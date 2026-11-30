@@ -1,0 +1,229 @@
+{
+ "n": 735,
+ "n_countries": 78,
+ "regions": {
+  "Europe": 291,
+  "East Asia & Pacific": 127,
+  "South Asia": 99,
+  "Sub-Saharan Africa": 98,
+  "Unknown": 53,
+  "Americas": 41,
+  "Middle East & North Africa": 26
+ },
+ "income": {
+  "High income": 343,
+  "Low & middle income": 339,
+  "Unknown": 53
+ },
+ "themes": {
+  "1": 170,
+  "2": 184,
+  "3": 171,
+  "4": 111,
+  "5": 99
+ },
+ "top_countries": {
+  "Netherlands": 135,
+  "India": 64,
+  "China": 59,
+  "Unknown": 53,
+  "Germany": 49,
+  "Indonesia": 35,
+  "Ghana": 28,
+  "United Kingdom": 28,
+  "United States": 24,
+  "South Africa": 24
+ },
+ "uncoded": 47,
+ "mean_sdgs": 2.05,
+ "multi_sdg_share": 60.7,
+ "explicit_sdg_share": 11.2,
+ "sdg_general_share": 43.7,
+ "interlinkage_share": 18.8,
+ "post2030_share": 29.8,
+ "sdg_any_pct": {
+  "1": 3.3,
+  "2": 10.6,
+  "3": 15.2,
+  "4": 7.1,
+  "5": 5.0,
+  "6": 8.4,
+  "7": 13.7,
+  "8": 9.8,
+  "9": 14.7,
+  "10": 11.0,
+  "11": 12.0,
+  "12": 10.3,
+  "13": 33.1,
+  "14": 3.5,
+  "15": 12.0,
+  "16": 26.5,
+  "17": 8.7
+ },
+ "sdg_primary": {
+  "13": 145,
+  "3": 73,
+  "16": 69,
+  "9": 51,
+  "7": 50,
+  "15": 45,
+  "2": 41,
+  "11": 38,
+  "4": 29,
+  "12": 29,
+  "17": 28,
+  "10": 28,
+  "8": 25,
+  "6": 14,
+  "5": 9,
+  "14": 8,
+  "1": 6
+ },
+ "levers_pct": {
+  "Governance": 21.0,
+  "Individual & collective action": 12.9,
+  "Science & technology": 12.8,
+  "Economy & finance": 12.4,
+  "Capacity building": 4.9
+ },
+ "methods_pct": {
+  "Conceptual / policy analysis": 28.2,
+  "Modelling / quantitative": 22.6,
+  "Qualitative / case study": 18.8,
+  "Review / synthesis": 6.8
+ },
+ "five_p_pct": {
+  "People": 39.5,
+  "Prosperity": 47.3,
+  "Planet": 49.0,
+  "Peace": 26.5,
+  "Partnership": 8.7
+ },
+ "theme_top_sdgs": {
+  "1": [
+   16,
+   17,
+   13
+  ],
+  "2": [
+   15,
+   11,
+   7
+  ],
+  "3": [
+   13,
+   16,
+   7
+  ],
+  "4": [
+   3,
+   16,
+   13
+  ],
+  "5": [
+   9,
+   16,
+   13
+  ]
+ },
+ "top_pairs": [
+  [
+   13,
+   16,
+   71
+  ],
+  [
+   7,
+   13,
+   48
+  ],
+  [
+   2,
+   13,
+   36
+  ],
+  [
+   9,
+   16,
+   36
+  ],
+  [
+   11,
+   13,
+   29
+  ],
+  [
+   16,
+   17,
+   29
+  ],
+  [
+   6,
+   13,
+   28
+  ],
+  [
+   10,
+   16,
+   28
+  ],
+  [
+   13,
+   15,
+   28
+  ],
+  [
+   6,
+   16,
+   27
+  ]
+ ],
+ "n_pairs_never": 2,
+ "n_hi": 343,
+ "n_lmi": 339,
+ "income_sig": [
+  {
+   "SDG": 8,
+   "HI": 5.831,
+   "LMI": 12.979,
+   "q": 0.026
+  }
+ ],
+ "levers_by_theme": {
+  "L_Governance": {
+   "1": 21.2,
+   "2": 14.1,
+   "3": 19.3,
+   "4": 22.5,
+   "5": 34.3
+  },
+  "L_Economy & finance": {
+   "1": 11.2,
+   "2": 13.0,
+   "3": 16.4,
+   "4": 7.2,
+   "5": 12.1
+  },
+  "L_Science & technology": {
+   "1": 4.1,
+   "2": 6.5,
+   "3": 2.9,
+   "4": 3.6,
+   "5": 66.7
+  },
+  "L_Individual & collective action": {
+   "1": 10.0,
+   "2": 14.7,
+   "3": 16.4,
+   "4": 13.5,
+   "5": 8.1
+  },
+  "L_Capacity building": {
+   "1": 7.6,
+   "2": 2.2,
+   "3": 2.9,
+   "4": 5.4,
+   "5": 8.1
+  }
+ }
+}

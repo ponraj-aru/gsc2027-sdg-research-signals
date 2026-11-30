@@ -1,0 +1,344 @@
+{
+ "n": 735,
+ "n_known_region": 682,
+ "area_global_pct": {
+  "Urban & infrastructure": 24.8,
+  "Food systems & nutrition": 10.6,
+  "Human well-being & capabilities": 26.5,
+  "Energy decarbonization & climate": 40.3,
+  "Sustainable & just economies": 26.1,
+  "Environmental commons": 20.8,
+  "Governance & partnerships": 31.3
+ },
+ "region_n": {
+  "Europe & Central Asia": 292,
+  "North America": 27,
+  "Latin America & Caribbean": 14,
+  "Sub-Saharan Africa": 98,
+  "Middle East & North Africa": 25,
+  "South Asia": 99,
+  "East Asia & Pacific": 127
+ },
+ "region_area_pct": {
+  "Europe & Central Asia": {
+   "Urban & infrastructure": 21.6,
+   "Food systems & nutrition": 8.6,
+   "Human well-being & capabilities": 21.6,
+   "Energy decarbonization & climate": 39.0,
+   "Sustainable & just economies": 22.9,
+   "Environmental commons": 20.2,
+   "Governance & partnerships": 33.9
+  },
+  "North America": {
+   "Urban & infrastructure": 40.7,
+   "Food systems & nutrition": 18.5,
+   "Human well-being & capabilities": 48.1,
+   "Energy decarbonization & climate": 40.7,
+   "Sustainable & just economies": 33.3,
+   "Environmental commons": 40.7,
+   "Governance & partnerships": 18.5
+  },
+  "Latin America & Caribbean": {
+   "Urban & infrastructure": 28.6,
+   "Food systems & nutrition": 14.3,
+   "Human well-being & capabilities": 28.6,
+   "Energy decarbonization & climate": 35.7,
+   "Sustainable & just economies": 14.3,
+   "Environmental commons": 28.6,
+   "Governance & partnerships": 42.9
+  },
+  "Sub-Saharan Africa": {
+   "Urban & infrastructure": 24.5,
+   "Food systems & nutrition": 12.2,
+   "Human well-being & capabilities": 36.7,
+   "Energy decarbonization & climate": 41.8,
+   "Sustainable & just economies": 25.5,
+   "Environmental commons": 19.4,
+   "Governance & partnerships": 34.7
+  },
+  "Middle East & North Africa": {
+   "Urban & infrastructure": 40.0,
+   "Food systems & nutrition": 12.0,
+   "Human well-being & capabilities": 20.0,
+   "Energy decarbonization & climate": 60.0,
+   "Sustainable & just economies": 36.0,
+   "Environmental commons": 28.0,
+   "Governance & partnerships": 40.0
+  },
+  "South Asia": {
+   "Urban & infrastructure": 24.2,
+   "Food systems & nutrition": 17.2,
+   "Human well-being & capabilities": 32.3,
+   "Energy decarbonization & climate": 50.5,
+   "Sustainable & just economies": 31.3,
+   "Environmental commons": 19.2,
+   "Governance & partnerships": 24.2
+  },
+  "East Asia & Pacific": {
+   "Urban & infrastructure": 26.0,
+   "Food systems & nutrition": 10.2,
+   "Human well-being & capabilities": 26.0,
+   "Energy decarbonization & climate": 33.1,
+   "Sustainable & just economies": 29.1,
+   "Environmental commons": 21.3,
+   "Governance & partnerships": 32.3
+  }
+ },
+ "region_primary_area_pct": {
+  "Europe & Central Asia": {
+   "Urban & infrastructure": 10.9,
+   "Food systems & nutrition": 5.7,
+   "Human well-being & capabilities": 14.7,
+   "Energy decarbonization & climate": 28.3,
+   "Sustainable & just economies": 10.6,
+   "Environmental commons": 10.9,
+   "Governance & partnerships": 18.9
+  },
+  "North America": {
+   "Urban & infrastructure": 20.0,
+   "Food systems & nutrition": 8.0,
+   "Human well-being & capabilities": 32.0,
+   "Energy decarbonization & climate": 16.0,
+   "Sustainable & just economies": 8.0,
+   "Environmental commons": 16.0,
+   "Governance & partnerships": 0.0
+  },
+  "Latin America & Caribbean": {
+   "Urban & infrastructure": 0.0,
+   "Food systems & nutrition": 7.1,
+   "Human well-being & capabilities": 28.6,
+   "Energy decarbonization & climate": 21.4,
+   "Sustainable & just economies": 7.1,
+   "Environmental commons": 21.4,
+   "Governance & partnerships": 14.3
+  },
+  "Sub-Saharan Africa": {
+   "Urban & infrastructure": 12.5,
+   "Food systems & nutrition": 7.3,
+   "Human well-being & capabilities": 21.9,
+   "Energy decarbonization & climate": 29.2,
+   "Sustainable & just economies": 10.4,
+   "Environmental commons": 9.4,
+   "Governance & partnerships": 9.4
+  },
+  "Middle East & North Africa": {
+   "Urban & infrastructure": 20.0,
+   "Food systems & nutrition": 4.0,
+   "Human well-being & capabilities": 4.0,
+   "Energy decarbonization & climate": 28.0,
+   "Sustainable & just economies": 20.0,
+   "Environmental commons": 12.0,
+   "Governance & partnerships": 12.0
+  },
+  "South Asia": {
+   "Urban & infrastructure": 12.5,
+   "Food systems & nutrition": 6.2,
+   "Human well-being & capabilities": 14.6,
+   "Energy decarbonization & climate": 40.6,
+   "Sustainable & just economies": 12.5,
+   "Environmental commons": 6.2,
+   "Governance & partnerships": 7.3
+  },
+  "East Asia & Pacific": {
+   "Urban & infrastructure": 15.4,
+   "Food systems & nutrition": 7.7,
+   "Human well-being & capabilities": 18.8,
+   "Energy decarbonization & climate": 21.4,
+   "Sustainable & just economies": 14.5,
+   "Environmental commons": 9.4,
+   "Governance & partnerships": 12.8
+  }
+ },
+ "region_top_emphasis": {
+  "Europe & Central Asia": [
+   "Governance & partnerships",
+   "Energy decarbonization & climate"
+  ],
+  "North America": [
+   "Environmental commons",
+   "Human well-being & capabilities"
+  ],
+  "Latin America & Caribbean": [
+   "Environmental commons",
+   "Governance & partnerships"
+  ],
+  "Sub-Saharan Africa": [
+   "Human well-being & capabilities",
+   "Food systems & nutrition"
+  ],
+  "Middle East & North Africa": [
+   "Urban & infrastructure",
+   "Energy decarbonization & climate"
+  ],
+  "South Asia": [
+   "Food systems & nutrition",
+   "Energy decarbonization & climate"
+  ],
+  "East Asia & Pacific": [
+   "Sustainable & just economies",
+   "Urban & infrastructure"
+  ]
+ },
+ "region_low_emphasis": {
+  "Europe & Central Asia": [
+   "Food systems & nutrition",
+   "Human well-being & capabilities"
+  ],
+  "North America": [
+   "Governance & partnerships",
+   "Energy decarbonization & climate"
+  ],
+  "Latin America & Caribbean": [
+   "Sustainable & just economies",
+   "Energy decarbonization & climate"
+  ],
+  "Sub-Saharan Africa": [
+   "Environmental commons",
+   "Sustainable & just economies"
+  ],
+  "Middle East & North Africa": [
+   "Human well-being & capabilities",
+   "Food systems & nutrition"
+  ],
+  "South Asia": [
+   "Governance & partnerships",
+   "Environmental commons"
+  ],
+  "East Asia & Pacific": [
+   "Energy decarbonization & climate",
+   "Food systems & nutrition"
+  ]
+ },
+ "country_leading_area": {
+  "Australia": [
+   "Urban & infrastructure",
+   33,
+   8
+  ],
+  "Austria": [
+   "Governance & partnerships",
+   29,
+   9
+  ],
+  "Bangladesh": [
+   "Energy decarbonization & climate",
+   43,
+   7
+  ],
+  "Belgium": [
+   "Governance & partnerships",
+   36,
+   11
+  ],
+  "Brazil": [
+   "Energy decarbonization & climate",
+   38,
+   8
+  ],
+  "China": [
+   "Energy decarbonization & climate",
+   25,
+   59
+  ],
+  "Finland": [
+   "Governance & partnerships",
+   75,
+   5
+  ],
+  "France": [
+   "Human well-being & capabilities",
+   40,
+   5
+  ],
+  "Germany": [
+   "Energy decarbonization & climate",
+   28,
+   49
+  ],
+  "Ghana": [
+   "Human well-being & capabilities",
+   43,
+   28
+  ],
+  "India": [
+   "Energy decarbonization & climate",
+   41,
+   64
+  ],
+  "Indonesia": [
+   "Human well-being & capabilities",
+   34,
+   35
+  ],
+  "Italy": [
+   "Governance & partnerships",
+   20,
+   13
+  ],
+  "Kenya": [
+   "Environmental commons",
+   17,
+   6
+  ],
+  "Morocco": [
+   "Urban & infrastructure",
+   33,
+   6
+  ],
+  "Nepal": [
+   "Energy decarbonization & climate",
+   44,
+   16
+  ],
+  "Netherlands": [
+   "Energy decarbonization & climate",
+   32,
+   135
+  ],
+  "Nigeria": [
+   "Human well-being & capabilities",
+   33,
+   15
+  ],
+  "Pakistan": [
+   "Energy decarbonization & climate",
+   33,
+   9
+  ],
+  "South Africa": [
+   "Energy decarbonization & climate",
+   38,
+   24
+  ],
+  "Spain": [
+   "Human well-being & capabilities",
+   25,
+   8
+  ],
+  "Thailand": [
+   "Energy decarbonization & climate",
+   43,
+   7
+  ],
+  "Turkey": [
+   "Urban & infrastructure",
+   40,
+   5
+  ],
+  "Uganda": [
+   "Energy decarbonization & climate",
+   60,
+   6
+  ],
+  "United Kingdom": [
+   "Energy decarbonization & climate",
+   43,
+   28
+  ],
+  "United States": [
+   "Human well-being & capabilities",
+   36,
+   24
+  ]
+ }
+}

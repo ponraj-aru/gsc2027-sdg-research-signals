@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "GSC2027 research signals: coded SDG dataset"
+authors:
+  - name: "GSC2027 Organizing Committee, University of Groningen"
+date-released: 2026-11-30
+license: CC-BY-4.0
+repository-code: "https://github.com/ponraj-aru/gsc2027-sdg-research-signals"
+keywords: [Sustainable Development Goals, post-2030 agenda, research priorities, GSC2027]

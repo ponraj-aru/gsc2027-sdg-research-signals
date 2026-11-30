@@ -1,0 +1,736 @@
+ID,Theme,Topic,Country,Region,Income,SDGs,Primary_SDG,N_SDGs,Explicit_SDGs,SDG_general,Mentions_interlinkage,Mentions_post2030,Levers,Methods,Primary_action_area,Urban & infrastructure,Food systems & nutrition,Human well-being & capabilities,Energy decarbonization & climate,Sustainable & just economies,Environmental commons,Governance & partnerships
+100,3,3.2,Nepal,South Asia,Low & middle income,2,2,1,,0,0,0,,,Food systems & nutrition,0,1,0,0,0,0,0
+101,1,1.1,Nepal,South Asia,Low & middle income,15;16,15,2,,0,0,0,Governance,,Environmental commons,0,0,0,0,0,1,1
+102,3,3.5,Netherlands,Europe & Central Asia,High income,13;16;9,13,3,,1,1,1,Governance,Qualitative / case study,Energy decarbonization & climate,1,0,0,1,0,0,1
+103,1,1.1,Ecuador,Latin America & Caribbean,Low & middle income,15,15,1,13;15,1,0,1,,Review / synthesis,Environmental commons,0,0,0,0,0,1,0
+104,1,1.1,Indonesia,East Asia & Pacific,Low & middle income,16,16,1,16,1,0,0,Governance,Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+105,2,2.1,Sri Lanka,South Asia,Low & middle income,13;6;2;5,13,4,,0,1,0,Individual & collective action,,Energy decarbonization & climate,0,1,1,1,0,1,0
+106,3,3.2,Nepal,South Asia,Low & middle income,13,13,1,,1,0,1,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+107,1,1.1,Nepal,South Asia,Low & middle income,7;8,7,2,,0,0,1,Economy & finance,,Energy decarbonization & climate,0,0,0,1,1,0,0
+109,4,4.5,Germany,Europe & Central Asia,High income,3;16,3,2,,1,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,1
+110,2,2.3,Belgium,Europe & Central Asia,High income,16;10,16,2,,1,0,1,,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,0,0,0,0,1,0,1
+111,2,2.3,Belgium,Europe & Central Asia,High income,10;4,10,2,,1,0,1,Capacity building;Individual & collective action,Qualitative / case study;Review / synthesis,Sustainable & just economies,0,0,1,0,1,0,0
+112,3,3.2,Finland,Europe & Central Asia,High income,16;13,16,2,,0,0,0,,Qualitative / case study,Governance & partnerships,0,0,0,1,0,0,1
+113,3,3.5,Finland,Europe & Central Asia,High income,16;10;17;13,16,4,,0,0,0,Economy & finance;Governance,,Governance & partnerships,0,0,0,1,1,0,1
+114,4,4.4,Netherlands,Europe & Central Asia,High income,3;10,3,2,,0,0,0,Governance,,Human well-being & capabilities,0,0,1,0,1,0,0
+115,1,1.5,India,South Asia,Low & middle income,7;9;13,7,3,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,1,0,0,1,0,0,0
+116,5,5.2,United Kingdom,Europe & Central Asia,High income,13;9,13,2,,0,0,0,Science & technology,Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,0,0
+117,3,3.4,Nepal,South Asia,Low & middle income,10;13;7,10,3,,1,1,1,Governance;Individual & collective action,Qualitative / case study,Sustainable & just economies,0,0,0,1,1,0,0
+118,3,3.2,United Kingdom,Europe & Central Asia,High income,16;9;13;8,16,4,,0,0,0,Economy & finance;Governance;Individual & collective action;Science & technology,Conceptual / policy analysis,Governance & partnerships,1,0,0,1,1,0,1
+119,2,2.1,Nepal,South Asia,Low & middle income,13;2;15,13,3,,0,0,0,,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,1,0,1,0,1,0
+120,2,2.1,Lebanon,Middle East & North Africa,Low & middle income,2;6;7;16;13,2,5,6;7;13,1,0,1,,,Food systems & nutrition,0,1,0,1,0,1,1
+121,3,3.3,United Kingdom,Europe & Central Asia,High income,12,12,1,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+122,4,4.3,Uganda,Sub-Saharan Africa,Low & middle income,13;3,13,2,3;11;13,1,0,0,Capacity building;Economy & finance;Governance;Individual & collective action,Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+123,3,3.2,Indonesia,East Asia & Pacific,Low & middle income,2;8;7;1;5,2,5,,0,0,0,Economy & finance,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Food systems & nutrition,0,1,1,1,1,0,0
+124,3,3.4,Thailand,East Asia & Pacific,Low & middle income,13;6;16,13,3,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,1,1
+125,5,5.2,India,South Asia,Low & middle income,13;17;7;16,13,4,7;13;17,1,1,1,Economy & finance;Governance;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,1
+126,3,3.2,India,South Asia,Low & middle income,13;6;11;16;3,13,5,,0,0,0,Individual & collective action,Modelling / quantitative;Qualitative / case study,Energy decarbonization & climate,1,0,1,1,0,1,1
+127,1,1.4,United States,North America,High income,4;10,4,2,4,1,0,1,Capacity building,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,1,0,0
+128,4,4.4,United States,North America,High income,4;10;9,4,3,,0,0,0,Capacity building;Science & technology,Conceptual / policy analysis,Human well-being & capabilities,1,0,1,0,1,0,0
+129,2,2.3,United States,North America,High income,4;9;10,4,3,,1,0,1,Capacity building;Science & technology,Conceptual / policy analysis,Human well-being & capabilities,1,0,1,0,1,0,0
+130,2,2.1,India,South Asia,Low & middle income,2;13;16,2,3,,1,0,1,Governance,Qualitative / case study;Conceptual / policy analysis,Food systems & nutrition,0,1,0,1,0,0,1
+131,3,3.3,India,South Asia,Low & middle income,9;13;16,9,3,,0,1,0,Economy & finance,Modelling / quantitative,Urban & infrastructure,1,0,0,1,0,0,1
+132,1,1.4,Mozambique,Sub-Saharan Africa,Low & middle income,17,17,1,,1,0,1,Economy & finance;Governance,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+133,3,3.5,Mozambique,Sub-Saharan Africa,Low & middle income,10;7;17;13;8,10,5,,0,1,0,Economy & finance,Qualitative / case study,Sustainable & just economies,0,0,0,1,1,0,1
+134,3,3.2,India,South Asia,Low & middle income,13;2;6;10;4,13,5,,0,1,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,1,1,1,1,1,0
+135,3,3.2,India,South Asia,Low & middle income,13;10;1;3;11,13,5,,0,1,0,Individual & collective action,Qualitative / case study,Energy decarbonization & climate,1,0,1,1,1,0,0
+136,3,3.2,India,South Asia,Low & middle income,13;2,13,2,,0,0,0,Individual & collective action,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,1,0,1,0,0,0
+137,2,2.1,United Kingdom,Europe & Central Asia,High income,16;7;13,16,3,,0,0,0,Governance,Modelling / quantitative;Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Governance & partnerships,0,0,0,1,0,0,1
+138,1,1.1,United Kingdom,Europe & Central Asia,High income,17;2;11;12;16;13;14;15;9,17,9,2;11;12;13;14;15;17,1,0,1,Capacity building;Governance;Science & technology,Modelling / quantitative,Governance & partnerships,1,1,0,1,1,1,1
+139,1,1.1,Morocco,Middle East & North Africa,Low & middle income,13;7;11;9,13,4,,0,0,0,Economy & finance,,Energy decarbonization & climate,1,0,0,1,0,0,0
+140,4,4.3,Morocco,Middle East & North Africa,Low & middle income,9,9,1,,0,1,0,Science & technology,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+141,4,4.4,Indonesia,East Asia & Pacific,Low & middle income,5;2;3,5,3,2;3;5,1,0,1,Governance,Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Human well-being & capabilities,0,1,1,0,0,0,0
+142,5,5.5,Indonesia,East Asia & Pacific,Low & middle income,9;16,9,2,,0,0,1,Economy & finance;Governance;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+143,1,1.1,Thailand,East Asia & Pacific,Low & middle income,17,17,1,,1,0,1,Individual & collective action,Qualitative / case study,Governance & partnerships,0,0,0,0,0,0,1
+144,4,4.4,Thailand,East Asia & Pacific,Low & middle income,3,3,1,3,1,0,0,,Review / synthesis,Human well-being & capabilities,0,0,1,0,0,0,0
+145,2,2.4,India,South Asia,Low & middle income,11;9,11,2,,1,0,1,Economy & finance;Science & technology,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+146,3,3.3,Bangladesh,South Asia,Low & middle income,7;13,7,2,,0,0,0,,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,0
+147,3,3.2,Bangladesh,South Asia,Low & middle income,13;11;6;14,13,4,,0,0,0,,Qualitative / case study;Review / synthesis,Energy decarbonization & climate,1,0,0,1,0,1,0
+148,4,4.5,India,South Asia,Low & middle income,3,3,1,3,1,0,0,,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+149,3,3.2,United Kingdom,Europe & Central Asia,High income,13,13,1,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+150,2,2.1,Indonesia,East Asia & Pacific,Low & middle income,16;2;6,16,3,,1,1,1,Governance,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,0,1,0,0,0,1,1
+151,1,1.1,Benin,Sub-Saharan Africa,Low & middle income,2,2,1,,1,0,1,,Qualitative / case study,Food systems & nutrition,0,1,0,0,0,0,0
+152,4,4.3,Benin,Sub-Saharan Africa,Low & middle income,2;3,2,2,,0,0,0,Individual & collective action,Qualitative / case study,Food systems & nutrition,0,1,1,0,0,0,0
+153,5,5.2,Benin,Sub-Saharan Africa,Low & middle income,2,2,1,,0,0,0,Governance;Science & technology,Qualitative / case study;Review / synthesis,Food systems & nutrition,0,1,0,0,0,0,0
+154,3,3.2,Pakistan,South Asia,Low & middle income,9;16,9,2,,0,0,0,Economy & finance;Governance,Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+155,4,4.3,Bangladesh,South Asia,Low & middle income,16;3;6;8,16,4,,0,0,0,Governance;Individual & collective action,Qualitative / case study,Governance & partnerships,0,0,1,0,1,1,1
+156,5,5.5,China,East Asia & Pacific,Low & middle income,8;9;11,8,3,,0,0,0,,,Sustainable & just economies,1,0,0,0,1,0,0
+157,5,5.3,Germany,Europe & Central Asia,High income,9,9,1,,0,1,0,Economy & finance,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,0
+158,1,1.5,India,South Asia,Low & middle income,,,0,,0,0,0,,Conceptual / policy analysis,,0,0,0,0,0,0,0
+159,5,5.2,China,East Asia & Pacific,Low & middle income,12;16,12,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,1
+160,4,4.2,Philippines,East Asia & Pacific,Low & middle income,2;6,2,2,2;13,1,0,0,Capacity building,,Food systems & nutrition,0,1,0,0,0,1,0
+161,2,2.3,Nepal,South Asia,Low & middle income,5;16;10;8;11,5,5,,0,0,0,Governance;Individual & collective action,Qualitative / case study,Human well-being & capabilities,1,0,1,0,1,0,1
+162,2,2.1,Philippines,East Asia & Pacific,Low & middle income,14,14,1,,0,1,0,,,Environmental commons,0,0,0,0,0,1,0
+163,2,2.5,Thailand,East Asia & Pacific,Low & middle income,13;12,13,2,,0,0,0,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,1,0,0
+164,5,5.2,Malaysia,East Asia & Pacific,Low & middle income,9;16;4,9,3,,1,1,1,Governance;Individual & collective action;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,0,1,0,0,0,1
+165,4,4.4,Philippines,East Asia & Pacific,Low & middle income,8;5,8,2,,1,0,1,,Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,0,0,1,0,1,0,0
+166,2,2.3,Bangladesh,South Asia,Low & middle income,10;16;8,10,3,,0,0,0,Governance;Individual & collective action,Qualitative / case study;Review / synthesis,Sustainable & just economies,0,0,0,0,1,0,1
+167,2,2.4,Netherlands,Europe & Central Asia,High income,7;16,7,2,,0,0,0,Economy & finance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,1
+168,3,3.1,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+169,2,2.4,Germany,Europe & Central Asia,High income,11,11,1,,0,0,0,Individual & collective action,Modelling / quantitative;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,0
+170,1,1.1,Nepal,South Asia,Low & middle income,7;8,7,2,,0,0,0,Economy & finance;Science & technology,,Energy decarbonization & climate,0,0,0,1,1,0,0
+171,4,4.5,Indonesia,East Asia & Pacific,Low & middle income,3;6;7;13,3,4,,0,0,0,Economy & finance,Modelling / quantitative,Human well-being & capabilities,0,0,1,1,0,1,0
+172,2,2.5,Germany,Europe & Central Asia,High income,12;2;13,12,3,2;12;13,1,0,1,Economy & finance;Science & technology,Modelling / quantitative;Qualitative / case study,Sustainable & just economies,0,1,0,1,1,0,0
+173,2,2.4,China,East Asia & Pacific,Low & middle income,11;13,11,2,,0,0,0,,Modelling / quantitative;Qualitative / case study,Urban & infrastructure,1,0,0,1,0,0,0
+174,1,1.3,India,South Asia,Low & middle income,2;3,2,2,2,1,0,0,,,Food systems & nutrition,0,1,1,0,0,0,0
+175,1,1.3,Indonesia,East Asia & Pacific,Low & middle income,3;10,3,2,,1,0,0,,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,1,0,0
+176,5,5.5,Netherlands,Europe & Central Asia,High income,9;7;11;16;13,9,5,,1,1,1,Governance;Science & technology,Modelling / quantitative;Conceptual / policy analysis,Urban & infrastructure,1,0,0,1,0,0,1
+177,2,2.1,Nepal,South Asia,Low & middle income,11;6;10,11,3,,1,1,1,Individual & collective action,Qualitative / case study,Urban & infrastructure,1,0,0,0,1,1,0
+178,4,4.5,India,South Asia,Low & middle income,6;3;5;11,6,4,3;5;6,1,1,0,,Modelling / quantitative,Environmental commons,1,0,1,0,0,1,0
+179,4,4.4,India,South Asia,Low & middle income,5;3;2,5,3,2;3;5,1,0,0,Individual & collective action,Conceptual / policy analysis,Human well-being & capabilities,0,1,1,0,0,0,0
+180,1,1.4,Spain,Europe & Central Asia,High income,4;16,4,2,,1,0,1,Capacity building;Governance,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,1
+181,1,1.1,Turkey,Middle East & North Africa,Low & middle income,11;7;17,11,3,7;11;14,1,0,1,,Qualitative / case study,Urban & infrastructure,1,0,0,1,0,0,1
+182,1,1.1,Azerbaijan,Europe & Central Asia,Low & middle income,13;15;11,13,3,,0,1,0,Economy & finance,Qualitative / case study,Energy decarbonization & climate,1,0,0,1,0,1,0
+183,2,2.2,Nepal,South Asia,Low & middle income,3;15,3,2,,1,1,1,,Review / synthesis;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,1,0
+184,2,2.1,China,East Asia & Pacific,Low & middle income,15;6,15,2,,0,1,0,,Modelling / quantitative;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+185,2,2.1,China,East Asia & Pacific,Low & middle income,2;15;12,2,3,,0,1,0,Science & technology,Modelling / quantitative;Conceptual / policy analysis,Food systems & nutrition,0,1,0,0,1,1,0
+186,3,3.5,South Africa,Sub-Saharan Africa,Low & middle income,13;16;6,13,3,,1,0,1,Governance,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,1,1
+187,3,3.2,Germany,Europe & Central Asia,High income,13;9;7,13,3,,0,1,0,Economy & finance;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,0,0
+188,1,1.1,China,East Asia & Pacific,Low & middle income,17;1;7;12;13;8;16,17,7,1;7;8;12;13;17,1,0,0,,,Governance & partnerships,0,0,1,1,1,0,1
+189,2,2.5,China,East Asia & Pacific,Low & middle income,12;7;13,12,3,,0,1,0,Economy & finance;Governance,Modelling / quantitative;Conceptual / policy analysis,Sustainable & just economies,0,0,0,1,1,0,0
+190,4,4.2,China,East Asia & Pacific,Low & middle income,12;2;11,12,3,,0,0,0,,Modelling / quantitative,Sustainable & just economies,1,1,0,0,1,0,0
+191,4,4.5,Nigeria,Sub-Saharan Africa,Low & middle income,3,3,1,3,1,0,0,,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,0
+192,1,1.5,United Kingdom,Europe & Central Asia,High income,10;5,10,2,,1,1,0,,,Sustainable & just economies,0,0,1,0,1,0,0
+193,3,3.4,Nigeria,Sub-Saharan Africa,Low & middle income,13;16;11,13,3,11;13;16,1,0,0,Governance,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,0,1
+194,3,3.4,Netherlands,Europe & Central Asia,High income,16;13;7,16,3,,0,0,0,Governance,,Governance & partnerships,0,0,0,1,0,0,1
+195,3,3.2,India,South Asia,Low & middle income,13;3,13,2,,0,0,0,Individual & collective action,Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+196,2,2.3,Morocco,Middle East & North Africa,Low & middle income,15;16,15,2,,1,0,1,Governance;Individual & collective action,Qualitative / case study,Environmental commons,0,0,0,0,0,1,1
+197,4,4.4,India,South Asia,Low & middle income,3;5,3,2,,0,0,0,,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,0
+198,1,1.2,DR Congo,Sub-Saharan Africa,Low & middle income,11;8;16;7;12;13;2;9,11,8,2;7;8;11;13;16,1,0,1,Individual & collective action;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,1,0,1,1,0,1
+199,2,2.1,Indonesia,East Asia & Pacific,Low & middle income,6,6,1,,0,0,0,Individual & collective action,Modelling / quantitative,Environmental commons,0,0,0,0,0,1,0
+200,2,2.1,France,Europe & Central Asia,High income,2;11,2,2,,1,0,1,,Modelling / quantitative;Conceptual / policy analysis,Food systems & nutrition,1,1,0,0,0,0,0
+201,1,1.1,United Kingdom,Europe & Central Asia,High income,4,4,1,,1,0,0,Capacity building,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+202,2,2.2,India,South Asia,Low & middle income,15,15,1,,1,0,1,Individual & collective action,Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+203,1,1.3,India,South Asia,Low & middle income,15;17,15,2,,1,1,1,Individual & collective action,Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,1
+205,3,3.5,New Zealand,East Asia & Pacific,High income,16;5,16,2,,1,1,1,Economy & finance;Governance,Modelling / quantitative,Governance & partnerships,0,0,1,0,0,0,1
+206,4,4.4,Malaysia,East Asia & Pacific,Low & middle income,16;3;10;1,16,4,,0,0,0,Governance,,Governance & partnerships,0,0,1,0,1,0,1
+207,5,5.3,Mexico,Latin America & Caribbean,Low & middle income,12;16;2,12,3,,1,0,0,Economy & finance;Governance,Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,0,1,0,0,1,0,1
+208,2,2.2,India,South Asia,Low & middle income,2;15;12,2,3,2;12;15,1,0,1,,Conceptual / policy analysis,Food systems & nutrition,0,1,0,0,1,1,0
+209,3,3.5,South Africa,Sub-Saharan Africa,Low & middle income,13,13,1,,0,0,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+210,2,2.3,Germany,Europe & Central Asia,High income,7,7,1,7,1,0,1,,Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+211,5,5.5,Malaysia,East Asia & Pacific,Low & middle income,16;9;12,16,3,,0,0,0,Governance;Science & technology,Conceptual / policy analysis,Governance & partnerships,1,0,0,0,1,0,1
+212,5,5.4,Kenya,Sub-Saharan Africa,Low & middle income,6;9;1,6,3,,1,0,1,Individual & collective action;Science & technology,Modelling / quantitative,Environmental commons,1,0,1,0,0,1,0
+213,1,1.3,France,Europe & Central Asia,High income,3;16;15;13;14;8,3,6,,0,0,0,Economy & finance;Governance;Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,1,1,1,1
+214,3,3.4,Nepal,South Asia,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+215,2,2.1,Germany,Europe & Central Asia,High income,2,2,1,,0,0,0,Economy & finance,,Food systems & nutrition,0,1,0,0,0,0,0
+216,1,1.1,The Gambia,Sub-Saharan Africa,Low & middle income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+217,1,1.2,Netherlands,Europe & Central Asia,High income,17;16;10,17,3,,1,0,0,Governance;Individual & collective action,Qualitative / case study;Review / synthesis,Governance & partnerships,0,0,0,0,1,0,1
+218,2,2.3,Morocco,Middle East & North Africa,Low & middle income,12;13;5;9;11;4,12,6,,0,1,0,Science & technology,,Sustainable & just economies,1,0,1,1,1,0,0
+219,4,4.4,India,South Asia,Low & middle income,10;12;7;8;5;16,10,6,,0,0,0,Governance,Conceptual / policy analysis,Sustainable & just economies,0,0,1,1,1,0,1
+220,3,3.3,Malawi,Sub-Saharan Africa,Low & middle income,13,13,1,2;13,1,0,0,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+221,1,1.1,South Africa,Sub-Saharan Africa,Low & middle income,16;15,16,2,,1,0,1,Governance,Qualitative / case study,Governance & partnerships,0,0,0,0,0,1,1
+222,2,2.1,China,East Asia & Pacific,Low & middle income,2;17,2,2,,0,1,1,,Modelling / quantitative;Conceptual / policy analysis,Food systems & nutrition,0,1,0,0,0,0,1
+223,3,3.4,Bangladesh,South Asia,Low & middle income,11;13;16,11,3,,1,1,1,Governance,Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,0,1,0,0,1
+224,3,3.2,Uganda,Sub-Saharan Africa,Low & middle income,13;2;15,13,3,,1,1,1,Individual & collective action,Qualitative / case study,Energy decarbonization & climate,0,1,0,1,0,1,0
+225,1,1.5,Austria,Europe & Central Asia,High income,16,16,1,,1,1,1,,Qualitative / case study,Governance & partnerships,0,0,0,0,0,0,1
+226,1,1.5,Spain,Europe & Central Asia,High income,15;17,15,2,,1,0,1,,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,1
+227,3,3.2,Ghana,Sub-Saharan Africa,Low & middle income,13;5;16,13,3,,0,0,0,Capacity building;Governance;Individual & collective action,Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,1
+228,1,1.1,Ethiopia,Sub-Saharan Africa,Low & middle income,6;13,6,2,6,1,0,1,Economy & finance;Governance;Individual & collective action,,Environmental commons,0,0,0,1,0,1,0
+229,4,4.4,Nigeria,Sub-Saharan Africa,Low & middle income,3;13;8;5;2;16;10,3,7,,0,0,0,Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,1,1,1,1,0,1
+230,5,5.4,United Kingdom,Europe & Central Asia,High income,9;16,9,2,,1,1,1,Governance;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+231,3,3.1,Germany,Europe & Central Asia,High income,15,15,1,,0,0,0,,Review / synthesis;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+232,3,3.2,Nigeria,Sub-Saharan Africa,Low & middle income,13;7,13,2,,1,1,1,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+233,3,3.3,South Africa,Sub-Saharan Africa,Low & middle income,13;7,13,2,7;13,1,0,1,Economy & finance,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+234,2,2.5,Turkey,Middle East & North Africa,Low & middle income,16;12;13,16,3,,1,1,1,Economy & finance;Governance,Review / synthesis;Conceptual / policy analysis,Governance & partnerships,0,0,0,1,1,0,1
+235,4,4.2,Ghana,Sub-Saharan Africa,Low & middle income,13;3,13,2,,0,0,0,,Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+236,4,4.4,Germany,Europe & Central Asia,High income,3;16,3,2,,1,1,0,,Modelling / quantitative;Review / synthesis,Human well-being & capabilities,0,0,1,0,0,0,1
+237,2,2.5,United Kingdom,Europe & Central Asia,High income,13,13,1,,0,0,0,,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,0
+238,2,2.1,China,East Asia & Pacific,Low & middle income,2;6;13;7;16,2,5,,1,1,1,,Modelling / quantitative,Food systems & nutrition,0,1,0,1,0,1,1
+239,2,2.1,Denmark,Europe & Central Asia,High income,7;2;1,7,3,1;7,1,1,1,Governance;Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,1,1,1,0,0,0
+240,3,3.3,Ireland,Europe & Central Asia,High income,10;8;13;5;7,10,5,,0,0,0,,Modelling / quantitative;Conceptual / policy analysis,Sustainable & just economies,0,0,1,1,1,0,0
+241,1,1.4,Netherlands,Europe & Central Asia,High income,16;17;13;9,16,4,,1,0,1,Economy & finance;Governance;Individual & collective action;Science & technology,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,1,0,0,1,0,0,1
+242,3,3.2,United Kingdom,Europe & Central Asia,High income,13,13,1,,1,0,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+243,3,3.5,United Kingdom,Europe & Central Asia,High income,13,13,1,,0,0,0,Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+244,5,5.5,Netherlands,Europe & Central Asia,High income,9;12,9,2,,0,0,0,,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,1,0,0
+245,3,3.5,Germany,Europe & Central Asia,High income,15;13;1;10,15,4,1;10;13;15,1,0,0,,Modelling / quantitative,Environmental commons,0,0,1,1,1,1,0
+246,1,1.4,Italy,Europe & Central Asia,High income,16,16,1,,1,0,0,Economy & finance,Modelling / quantitative;Qualitative / case study,Governance & partnerships,0,0,0,0,0,0,1
+247,2,2.5,Burkina Faso,Sub-Saharan Africa,Low & middle income,8;10;7,8,3,,1,0,0,Economy & finance,Modelling / quantitative,Sustainable & just economies,0,0,0,1,1,0,0
+248,2,2.5,Burkina Faso,Sub-Saharan Africa,Low & middle income,16,16,1,,0,0,0,Economy & finance,,Governance & partnerships,0,0,0,0,0,0,1
+249,5,5.5,South Africa,Sub-Saharan Africa,Low & middle income,9;16,9,2,,1,1,1,Governance;Individual & collective action;Science & technology,Review / synthesis;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+250,2,2.4,Israel,Middle East & North Africa,High income,11;15,11,2,11,0,0,0,,,Urban & infrastructure,1,0,0,0,0,1,0
+251,3,3.3,Poland,Europe & Central Asia,High income,13;10;3,13,3,,1,1,1,,Modelling / quantitative,Energy decarbonization & climate,0,0,1,1,1,0,0
+252,1,1.3,Netherlands,Europe & Central Asia,High income,13;7;16,13,3,,1,1,1,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,1
+253,3,3.5,Belgium,Europe & Central Asia,High income,15;6;13;11,15,4,,0,1,0,Individual & collective action,,Environmental commons,1,0,0,1,0,1,0
+254,4,4.4,Ghana,Sub-Saharan Africa,Low & middle income,3,3,1,3,1,0,0,Economy & finance,Review / synthesis,Human well-being & capabilities,0,0,1,0,0,0,0
+255,5,5.5,Ghana,Sub-Saharan Africa,Low & middle income,9,9,1,,0,0,0,,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,0
+256,4,4.4,India,South Asia,Low & middle income,3;10;8,3,3,,1,0,1,Individual & collective action,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,1,0,0
+257,2,2.1,Ghana,Sub-Saharan Africa,Low & middle income,4;6;12;16;14,4,5,,1,0,1,Individual & collective action,,Human well-being & capabilities,0,0,1,0,1,1,1
+258,4,4.2,China,East Asia & Pacific,Low & middle income,3,3,1,,0,0,0,,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,0
+259,4,4.4,Spain,Europe & Central Asia,High income,8;3;13,8,3,,0,0,0,Economy & finance,Modelling / quantitative,Sustainable & just economies,0,0,1,1,1,0,0
+260,2,2.3,Denmark,Europe & Central Asia,High income,7;16,7,2,,0,0,0,Governance;Individual & collective action,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,1
+261,3,3.5,Germany,Europe & Central Asia,High income,16;13;15;17,16,4,6;13;14;16;17,1,0,1,Governance,Review / synthesis,Governance & partnerships,0,0,0,1,0,1,1
+262,1,1.5,Netherlands,Europe & Central Asia,High income,16;17;5,16,3,,1,0,0,Governance,Qualitative / case study,Governance & partnerships,0,0,1,0,0,0,1
+263,1,1.1,Netherlands,Europe & Central Asia,High income,16;17;5;10,16,4,,1,0,0,Governance,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,0,0,1,0,1,0,1
+264,3,3.5,South Africa,Sub-Saharan Africa,Low & middle income,7,7,1,,0,0,0,Governance;Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+265,5,5.2,South Africa,Sub-Saharan Africa,Low & middle income,7;9;6;13,7,4,,0,1,0,Science & technology,Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,1,0
+266,3,3.2,Canada,North America,High income,10;3;13;14,10,4,,0,1,0,,Conceptual / policy analysis,Sustainable & just economies,0,0,1,1,1,1,0
+267,3,3.5,Pakistan,South Asia,Low & middle income,13,13,1,,0,0,0,Governance,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,0
+268,4,4.2,Ghana,Sub-Saharan Africa,Low & middle income,16;2,16,2,,0,0,0,Capacity building;Governance,Modelling / quantitative;Qualitative / case study,Governance & partnerships,0,1,0,0,0,0,1
+269,3,3.5,Indonesia,East Asia & Pacific,Low & middle income,7;13;16,7,3,,0,0,0,Governance,Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,1
+270,4,4.1,Pakistan,South Asia,Low & middle income,3,3,1,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+271,3,3.3,Netherlands,Europe & Central Asia,High income,4;9,4,2,,1,1,1,Capacity building;Economy & finance;Governance;Individual & collective action;Science & technology,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,1,0,1,0,0,0,0
+272,5,5.1,Morocco,Middle East & North Africa,Low & middle income,9;15,9,2,,0,1,0,Science & technology,Modelling / quantitative;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,1,0
+273,3,3.5,Ghana,Sub-Saharan Africa,Low & middle income,13;5,13,2,5;13,1,0,1,Economy & finance;Governance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+274,2,2.5,Germany,Europe & Central Asia,High income,12;7,12,2,,1,0,1,,Modelling / quantitative;Conceptual / policy analysis,Sustainable & just economies,0,0,0,1,1,0,0
+275,2,2.1,Italy,Europe & Central Asia,High income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+276,3,3.1,Italy,Europe & Central Asia,High income,,,0,,0,1,0,,,,0,0,0,0,0,0,0
+277,1,1.1,China,East Asia & Pacific,Low & middle income,3,3,1,,1,0,1,,Modelling / quantitative;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+278,2,2.5,South Africa,Sub-Saharan Africa,Low & middle income,8,8,1,,1,1,0,,Modelling / quantitative,Sustainable & just economies,0,0,0,0,1,0,0
+279,5,5.5,Yemen,Middle East & North Africa,Low & middle income,16,16,1,,1,0,1,Governance;Science & technology,Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+280,3,3.2,Cameroon,Sub-Saharan Africa,Low & middle income,13;15;16,13,3,,0,1,0,Governance;Individual & collective action,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,1,1
+281,1,1.1,Afghanistan,South Asia,Low & middle income,16;17,16,2,,1,0,1,Governance;Individual & collective action,Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+282,5,5.3,Afghanistan,South Asia,Low & middle income,9;16,9,2,,1,0,0,Governance;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+283,5,5.2,Israel,Middle East & North Africa,High income,16;3;4;9;2;13;5;17;10,16,9,2;3;4;5;13;16;17,1,0,1,Capacity building;Science & technology,,Governance & partnerships,1,1,1,1,1,0,1
+284,2,2.2,United States,North America,High income,15;14;11,15,3,,0,1,0,Individual & collective action,Conceptual / policy analysis,Environmental commons,1,0,0,0,0,1,0
+286,4,4.4,Indonesia,East Asia & Pacific,Low & middle income,10;16;3;12,10,4,,0,0,0,Governance;Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,0,0,1,0,1,0,1
+287,4,4.4,Japan,East Asia & Pacific,High income,15;17,15,2,,0,0,0,Individual & collective action,Modelling / quantitative;Qualitative / case study,Environmental commons,0,0,0,0,0,1,1
+288,5,5.1,Sudan,Sub-Saharan Africa,Low & middle income,15;16;9,15,3,,1,0,1,,Modelling / quantitative;Conceptual / policy analysis,Environmental commons,1,0,0,0,0,1,1
+289,2,2.5,Pakistan,South Asia,Low & middle income,12;13;2,12,3,,0,0,0,Individual & collective action,Conceptual / policy analysis,Sustainable & just economies,0,1,0,1,1,0,0
+290,2,2.3,Netherlands,Europe & Central Asia,High income,7;10,7,2,,1,0,1,,,Energy decarbonization & climate,0,0,0,1,1,0,0
+291,5,5.3,Tanzania,Sub-Saharan Africa,Low & middle income,6,6,1,,0,0,0,Science & technology,Modelling / quantitative;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+292,1,1.4,Pakistan,South Asia,Low & middle income,17,17,1,,1,1,1,Governance,Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+293,3,3.3,Tanzania,Sub-Saharan Africa,Low & middle income,10;8;16,10,3,,1,1,1,Governance,Review / synthesis,Sustainable & just economies,0,0,0,0,1,0,1
+294,2,2.3,South Africa,Sub-Saharan Africa,Low & middle income,3;10,3,2,,0,0,0,,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,1,0,0
+295,1,1.2,Austria,Europe & Central Asia,High income,17,17,1,,0,0,0,Individual & collective action,Qualitative / case study,Governance & partnerships,0,0,0,0,0,0,1
+296,2,2.5,Indonesia,East Asia & Pacific,Low & middle income,8;9,8,2,,1,0,1,Economy & finance;Individual & collective action;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,1,0,0,0,1,0,0
+297,5,5.5,China,East Asia & Pacific,Low & middle income,9;16;17,9,3,,1,0,1,Governance;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+298,4,4.4,Germany,Europe & Central Asia,High income,2;3;4;5;10,2,5,,0,0,0,,Conceptual / policy analysis,Food systems & nutrition,0,1,1,0,1,0,0
+299,5,5.1,Morocco,Middle East & North Africa,Low & middle income,15;9;13,15,3,13;15,1,1,0,Science & technology,Qualitative / case study;Conceptual / policy analysis,Environmental commons,1,0,0,1,0,1,0
+300,1,1.2,Netherlands,Europe & Central Asia,High income,9,9,1,,1,1,0,Science & technology,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+301,5,5.2,Kenya,Sub-Saharan Africa,Low & middle income,9;16,9,2,,1,0,1,Capacity building;Governance;Science & technology,Modelling / quantitative;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+302,3,3.4,United States,North America,High income,3;1;6;16;13,3,5,,0,0,0,Individual & collective action,Qualitative / case study;Review / synthesis,Human well-being & capabilities,0,0,1,1,0,1,1
+303,5,5.5,Kenya,Sub-Saharan Africa,Low & middle income,2;16;13,2,3,2;12;13,1,0,1,Governance;Science & technology,,Food systems & nutrition,0,1,0,1,0,0,1
+304,2,2.2,Netherlands,Europe & Central Asia,High income,2,2,1,,0,0,0,Economy & finance,,Food systems & nutrition,0,1,0,0,0,0,0
+305,1,1.4,Italy,Europe & Central Asia,High income,2;12;16,2,3,,1,0,1,,,Food systems & nutrition,0,1,0,0,1,0,1
+306,1,1.2,United Kingdom,Europe & Central Asia,High income,16;17,16,2,,1,0,1,Governance;Individual & collective action,Qualitative / case study;Review / synthesis,Governance & partnerships,0,0,0,0,0,0,1
+307,3,3.3,Bangladesh,South Asia,Low & middle income,13;4,13,2,,0,0,0,Capacity building;Individual & collective action,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+308,4,4.4,Zimbabwe,Sub-Saharan Africa,Low & middle income,13;2;3,13,3,,0,0,0,Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,1,1,1,0,0,0
+309,1,1.2,Malawi,Sub-Saharan Africa,Low & middle income,2,2,1,,0,0,0,,Modelling / quantitative,Food systems & nutrition,0,1,0,0,0,0,0
+310,4,4.1,Pakistan,South Asia,Low & middle income,13;3;11,13,3,11;13,1,0,0,Science & technology,Modelling / quantitative,Energy decarbonization & climate,1,0,1,1,0,0,0
+311,3,3.3,China,East Asia & Pacific,Low & middle income,13;16;8,13,3,,0,1,0,Governance;Individual & collective action;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,1,0,1
+312,3,3.3,Bangladesh,South Asia,Low & middle income,10;13;16,10,3,,0,1,0,Governance;Individual & collective action,Conceptual / policy analysis,Sustainable & just economies,0,0,0,1,1,0,1
+313,1,1.1,Netherlands,Europe & Central Asia,High income,13;16;8,13,3,,1,0,0,Governance;Individual & collective action,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,1,0,1
+314,1,1.1,Saudi Arabia,Middle East & North Africa,High income,12;16;7;13,12,4,7;12;13;16,1,0,1,Economy & finance;Governance,Modelling / quantitative,Sustainable & just economies,0,0,0,1,1,0,1
+315,4,4.3,Nigeria,Sub-Saharan Africa,Low & middle income,3,3,1,,0,1,0,,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+316,3,3.3,India,South Asia,Low & middle income,13;10,13,2,,0,0,0,Individual & collective action,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,1,0,0
+317,3,3.2,South Africa,Sub-Saharan Africa,Low & middle income,13;7,13,2,,1,0,1,Capacity building;Individual & collective action,,Energy decarbonization & climate,0,0,0,1,0,0,0
+318,2,2.1,South Africa,Sub-Saharan Africa,Low & middle income,6;13;10;11,6,4,3;5;6;10;11;13,1,0,1,Individual & collective action,Conceptual / policy analysis,Environmental commons,1,0,0,1,1,1,0
+319,5,5.2,Turkey,Middle East & North Africa,Low & middle income,9;8,9,2,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,0,1,0,0
+320,1,1.2,Argentina,Latin America & Caribbean,Low & middle income,4;13;12,4,3,11;12;13;15,1,0,1,Capacity building,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,1,1,0,0
+321,3,3.3,Ghana,Sub-Saharan Africa,Low & middle income,11;13;15,11,3,,0,0,0,,,Urban & infrastructure,1,0,0,1,0,1,0
+322,4,4.5,Malaysia,East Asia & Pacific,Low & middle income,3;17,3,2,,0,0,0,Economy & finance,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,1
+323,4,4.5,Ghana,Sub-Saharan Africa,Low & middle income,3;16,3,2,,1,0,1,Governance,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,1
+324,4,4.4,Ghana,Sub-Saharan Africa,Low & middle income,3;16,3,2,,0,0,0,,Review / synthesis;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,1
+325,5,5.4,Nigeria,Sub-Saharan Africa,Low & middle income,4;10,4,2,,0,0,0,Individual & collective action,Qualitative / case study,Human well-being & capabilities,0,0,1,0,1,0,0
+326,4,4.3,Nigeria,Sub-Saharan Africa,Low & middle income,3,3,1,,1,0,1,Economy & finance;Individual & collective action,,Human well-being & capabilities,0,0,1,0,0,0,0
+327,1,1.1,Zimbabwe,Sub-Saharan Africa,Low & middle income,13,13,1,13,1,0,1,Economy & finance;Governance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+328,1,1.5,Venezuela,Latin America & Caribbean,Low & middle income,3,3,1,,1,0,1,,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+329,3,3.2,United States,North America,High income,11;10;13;6,11,4,,0,0,0,,Modelling / quantitative,Urban & infrastructure,1,0,0,1,1,1,0
+330,1,1.4,India,South Asia,Low & middle income,8,8,1,,0,0,0,,Modelling / quantitative,Sustainable & just economies,0,0,0,0,1,0,0
+331,2,2.3,Denmark,Europe & Central Asia,High income,16;4;10;7,16,4,,0,0,0,,Conceptual / policy analysis,Governance & partnerships,0,0,1,1,1,0,1
+332,5,5.5,Germany,Europe & Central Asia,High income,8;16;10;11;9,8,5,,0,0,0,Economy & finance;Governance,,Sustainable & just economies,1,0,0,0,1,0,1
+333,1,1.2,Switzerland,Europe & Central Asia,High income,16;17;4,16,3,,1,1,1,Capacity building;Governance;Individual & collective action,Qualitative / case study,Governance & partnerships,0,0,1,0,0,0,1
+334,1,1.5,Netherlands,Europe & Central Asia,High income,11;16,11,2,11,1,0,1,Governance,Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,1
+335,2,2.3,United Kingdom,Europe & Central Asia,High income,5;7;16;8;10,5,5,,1,0,1,Governance;Individual & collective action,Modelling / quantitative;Qualitative / case study,Human well-being & capabilities,0,0,1,1,1,0,1
+336,3,3.4,China,East Asia & Pacific,Low & middle income,5;16;13,5,3,,0,1,0,Governance;Individual & collective action,Modelling / quantitative;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,1,0,0,1
+337,3,3.1,Nepal,South Asia,Low & middle income,13;6;11;15,13,4,,0,0,0,,,Energy decarbonization & climate,1,0,0,1,0,1,0
+338,5,5.5,United States,North America,High income,9;7,9,2,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,1,0,0,0
+339,1,1.1,Netherlands,Europe & Central Asia,High income,1,1,1,1,1,0,1,,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+340,1,1.5,Brazil,Latin America & Caribbean,Low & middle income,13,13,1,13,1,0,0,Governance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+341,1,1.3,China,East Asia & Pacific,Low & middle income,,,0,,1,1,1,,Modelling / quantitative,,0,0,0,0,0,0,0
+342,5,5.5,South Africa,Sub-Saharan Africa,Low & middle income,16;9;17;3;10,16,5,,1,0,1,Governance;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,1,0,1,0,1,0,1
+343,2,2.1,Netherlands,Europe & Central Asia,High income,2;6;13,2,3,,1,1,1,,Modelling / quantitative,Food systems & nutrition,0,1,0,1,0,1,0
+344,2,2.5,China,East Asia & Pacific,Low & middle income,10;15;8,10,3,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,1,0
+345,3,3.5,India,South Asia,Low & middle income,13,13,1,,0,0,0,Economy & finance,,Energy decarbonization & climate,0,0,0,1,0,0,0
+347,3,3.3,India,South Asia,Low & middle income,7;13,7,2,,0,0,0,Economy & finance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+348,2,2.1,Thailand,East Asia & Pacific,Low & middle income,2,2,1,,0,1,0,Science & technology,Modelling / quantitative,Food systems & nutrition,0,1,0,0,0,0,0
+349,2,2.4,China,East Asia & Pacific,Low & middle income,11,11,1,,0,0,0,,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+350,2,2.5,Belgium,Europe & Central Asia,High income,2;8;12,2,3,,1,0,1,,Modelling / quantitative,Food systems & nutrition,0,1,0,0,1,0,0
+351,3,3.5,United States,North America,High income,2;13;16,2,3,,1,0,1,Governance,Modelling / quantitative;Review / synthesis,Food systems & nutrition,0,1,0,1,0,0,1
+352,2,2.5,Belgium,Europe & Central Asia,High income,15;13;2;12,15,4,,0,0,0,Economy & finance,,Environmental commons,0,1,0,1,1,1,0
+353,3,3.2,Germany,Europe & Central Asia,High income,2;13;15,2,3,,0,0,0,,Modelling / quantitative;Qualitative / case study,Food systems & nutrition,0,1,0,1,0,1,0
+354,2,2.1,Pakistan,South Asia,Low & middle income,16;10;11,16,3,,1,1,1,Governance,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,1,0,0,0,1,0,1
+355,5,5.5,Germany,Europe & Central Asia,High income,17;9;16,17,3,,1,0,1,,Conceptual / policy analysis,Governance & partnerships,1,0,0,0,0,0,1
+356,5,5.4,Uruguay,Latin America & Caribbean,High income,4;9,4,2,,0,1,0,Capacity building;Science & technology,Qualitative / case study,Human well-being & capabilities,1,0,1,0,0,0,0
+357,3,3.5,Netherlands,Europe & Central Asia,High income,13;16,13,2,,0,0,0,Economy & finance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,1
+358,3,3.5,Netherlands,Europe & Central Asia,High income,13;17;16,13,3,,0,0,0,Economy & finance;Individual & collective action,,Energy decarbonization & climate,0,0,0,1,0,0,1
+359,3,3.5,Netherlands,Europe & Central Asia,High income,13;16,13,2,,0,0,0,Economy & finance;Governance;Individual & collective action,,Energy decarbonization & climate,0,0,0,1,0,0,1
+360,2,2.1,Singapore,East Asia & Pacific,High income,7;9;13;12,7,4,,0,0,0,Science & technology,Modelling / quantitative,Energy decarbonization & climate,1,0,0,1,1,0,0
+361,3,3.3,China,East Asia & Pacific,Low & middle income,13;6;7;15;9,13,5,,0,1,0,Science & technology,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,1,0
+362,2,2.2,China,East Asia & Pacific,Low & middle income,15;11;16,15,3,,0,1,0,Governance,,Environmental commons,1,0,0,0,0,1,1
+363,1,1.4,Spain,Europe & Central Asia,High income,4,4,1,,1,0,1,Capacity building,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+364,3,3.5,Egypt,Middle East & North Africa,Low & middle income,7,7,1,,0,0,0,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+365,5,5.5,Netherlands,Europe & Central Asia,High income,9;12;17,9,3,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,0,1,0,1
+366,2,2.1,Egypt,Middle East & North Africa,Low & middle income,7,7,1,,0,0,0,Economy & finance,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+367,1,1.1,Belgium,Europe & Central Asia,High income,13;15;14,13,3,,0,0,0,Individual & collective action,Modelling / quantitative;Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,1,0
+368,2,2.1,Czech Republic,Europe & Central Asia,High income,2;13;16,2,3,,0,1,0,Economy & finance;Governance,Modelling / quantitative;Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Food systems & nutrition,0,1,0,1,0,0,1
+369,5,5.5,Cyprus,Europe & Central Asia,High income,2,2,1,,0,1,0,Governance;Science & technology,Review / synthesis;Conceptual / policy analysis,Food systems & nutrition,0,1,0,0,0,0,0
+370,3,3.5,Nigeria,Sub-Saharan Africa,Low & middle income,13;10;16;11,13,4,,0,1,0,Economy & finance;Governance,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,1,0,1
+371,2,2.2,Portugal,Europe & Central Asia,High income,15;13;14,15,3,14,1,0,1,,Modelling / quantitative;Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Environmental commons,0,0,0,1,0,1,0
+372,4,4.3,Nepal,South Asia,Low & middle income,3,3,1,,0,0,0,Economy & finance,,Human well-being & capabilities,0,0,1,0,0,0,0
+373,3,3.5,Germany,Europe & Central Asia,High income,16;7,16,2,,0,0,0,Governance,Conceptual / policy analysis,Governance & partnerships,0,0,0,1,0,0,1
+374,2,2.1,Uganda,Sub-Saharan Africa,Low & middle income,7,7,1,7,1,0,0,Economy & finance,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,0
+375,4,4.3,Nepal,South Asia,Low & middle income,16;3,16,2,,0,0,0,Economy & finance;Governance,Review / synthesis,Governance & partnerships,0,0,1,0,0,0,1
+376,5,5.5,Netherlands,Europe & Central Asia,High income,16;6;9;17;4;13,16,6,6,1,1,1,Capacity building;Governance;Science & technology,Modelling / quantitative,Governance & partnerships,1,0,1,1,0,1,1
+377,1,1.5,Germany,Europe & Central Asia,High income,16;17,16,2,,1,0,1,Governance,Qualitative / case study,Governance & partnerships,0,0,0,0,0,0,1
+378,1,1.2,Oman,Middle East & North Africa,High income,12,12,1,,0,0,0,Individual & collective action,,Sustainable & just economies,0,0,0,0,1,0,0
+379,2,2.2,Ghana,Sub-Saharan Africa,Low & middle income,15;11;9,15,3,,0,0,0,Science & technology,Modelling / quantitative,Environmental commons,1,0,0,0,0,1,0
+380,5,5.1,Cyprus,Europe & Central Asia,High income,7,7,1,,0,0,1,Science & technology,,Energy decarbonization & climate,0,0,0,1,0,0,0
+381,5,5.5,Netherlands,Europe & Central Asia,High income,9;12;15,9,3,,1,0,1,Economy & finance,,Urban & infrastructure,1,0,0,0,1,1,0
+382,4,4.5,Indonesia,East Asia & Pacific,Low & middle income,11;3,11,2,,0,0,0,,Modelling / quantitative,Urban & infrastructure,1,0,1,0,0,0,0
+383,4,4.4,Indonesia,East Asia & Pacific,Low & middle income,3;16;10,3,3,3;16,1,0,1,Governance,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,1,0,1
+384,1,1.5,Ghana,Sub-Saharan Africa,Low & middle income,4,4,1,4,1,0,0,Capacity building,,Human well-being & capabilities,0,0,1,0,0,0,0
+385,2,2.1,China,East Asia & Pacific,Low & middle income,2;15;13,2,3,,1,1,1,Governance;Science & technology,Modelling / quantitative;Review / synthesis;Conceptual / policy analysis,Food systems & nutrition,0,1,0,1,0,1,0
+386,2,2.1,China,East Asia & Pacific,Low & middle income,2;15;13,2,3,,1,1,1,Economy & finance;Governance;Individual & collective action,Modelling / quantitative;Conceptual / policy analysis,Food systems & nutrition,0,1,0,1,0,1,0
+387,2,2.3,Nepal,South Asia,Low & middle income,10;16;11,10,3,,1,0,0,Governance;Individual & collective action,Qualitative / case study,Sustainable & just economies,1,0,0,0,1,0,1
+388,3,3.1,Czech Republic,Europe & Central Asia,High income,13;2,13,2,,0,1,0,,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,1,0,1,0,0,0
+389,5,5.5,Taiwan,East Asia & Pacific,High income,9;11;16,9,3,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,0,1
+390,4,4.5,Ghana,Sub-Saharan Africa,Low & middle income,1;3;10;4;13,1,5,1;3;4;10;13,1,1,1,Governance;Individual & collective action,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,1,1,0,0
+391,2,2.5,Italy,Europe & Central Asia,High income,12,12,1,12,1,1,1,Economy & finance;Governance;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,0,0,0,0,1,0,0
+392,5,5.1,Kenya,Sub-Saharan Africa,Low & middle income,3;9,3,2,,0,0,0,Science & technology,Modelling / quantitative,Human well-being & capabilities,1,0,1,0,0,0,0
+393,5,5.5,Germany,Europe & Central Asia,High income,13;9,13,2,,0,0,0,Governance;Science & technology,Modelling / quantitative,Energy decarbonization & climate,1,0,0,1,0,0,0
+394,2,2.1,Belgium,Europe & Central Asia,High income,16;6;10,16,3,,0,0,0,Governance;Individual & collective action,Qualitative / case study,Governance & partnerships,0,0,0,0,1,1,1
+395,2,2.1,China,East Asia & Pacific,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+396,3,3.4,Germany,Europe & Central Asia,High income,13;5;16;10;11;8,13,6,,1,0,1,Governance,Modelling / quantitative;Qualitative / case study,Energy decarbonization & climate,1,0,1,1,1,0,1
+397,2,2.2,Indonesia,East Asia & Pacific,Low & middle income,15,15,1,,1,1,1,,,Environmental commons,0,0,0,0,0,1,0
+398,1,1.1,Vietnam,East Asia & Pacific,Low & middle income,15;8;16;14,15,4,14,1,0,1,Governance;Individual & collective action,Qualitative / case study,Environmental commons,0,0,0,0,1,1,1
+399,5,5.4,Indonesia,East Asia & Pacific,Low & middle income,9;7;6;16;13,9,5,6;7;9;13,1,1,1,Economy & finance;Governance;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,0,0,1,0,1,1
+400,5,5.5,Indonesia,East Asia & Pacific,Low & middle income,16;10,16,2,16,1,0,1,Governance;Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Governance & partnerships,0,0,0,0,1,0,1
+401,4,4.4,Nigeria,Sub-Saharan Africa,Low & middle income,11;3,11,2,3;11,1,1,0,,Modelling / quantitative;Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Urban & infrastructure,1,0,1,0,0,0,0
+402,5,5.1,United Arab Emirates,Middle East & North Africa,High income,13;3,13,2,,0,0,0,Science & technology,Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+403,4,4.1,China,East Asia & Pacific,Low & middle income,11,11,1,,0,0,0,,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+404,3,3.3,Netherlands,Europe & Central Asia,High income,7;3,7,2,,0,0,0,Individual & collective action,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,0
+405,4,4.5,Germany,Europe & Central Asia,High income,13;3;15,13,3,,1,0,0,Individual & collective action,Modelling / quantitative;Qualitative / case study,Energy decarbonization & climate,0,0,1,1,0,1,0
+406,3,3.3,China,East Asia & Pacific,Low & middle income,13,13,1,,0,0,0,,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+407,4,4.2,Netherlands,Europe & Central Asia,High income,15;16,15,2,,1,0,1,,Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,1
+408,3,3.5,India,South Asia,Low & middle income,13;12,13,2,,0,0,0,Economy & finance,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,1,0,0
+409,3,3.3,China,East Asia & Pacific,Low & middle income,13;8,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,1,0,0
+410,3,3.2,India,South Asia,Low & middle income,13;11,13,2,,0,0,0,,,Energy decarbonization & climate,1,0,0,1,0,0,0
+411,3,3.1,Canada,North America,High income,2;13,2,2,,0,0,0,,Modelling / quantitative;Conceptual / policy analysis,Food systems & nutrition,0,1,0,1,0,0,0
+413,1,1.5,United Kingdom,Europe & Central Asia,High income,16,16,1,,1,0,1,Governance,Modelling / quantitative,Governance & partnerships,0,0,0,0,0,0,1
+414,2,2.2,Germany,Europe & Central Asia,High income,15,15,1,,0,0,0,,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+415,2,2.3,South Africa,Sub-Saharan Africa,Low & middle income,10,10,1,,1,0,0,Economy & finance,Modelling / quantitative,Sustainable & just economies,0,0,0,0,1,0,0
+416,1,1.1,India,South Asia,Low & middle income,17;16,17,2,,1,1,0,Governance,Modelling / quantitative;Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+417,1,1.5,United States,North America,High income,12,12,1,,1,0,1,Economy & finance,Conceptual / policy analysis,Sustainable & just economies,0,0,0,0,1,0,0
+418,2,2.4,United States,North America,High income,3;11;15,3,3,,0,0,0,,,Human well-being & capabilities,1,0,1,0,0,1,0
+419,4,4.4,Germany,Europe & Central Asia,High income,3;5;10,3,3,3;5;10;17,1,0,1,Capacity building;Individual & collective action,,Human well-being & capabilities,0,0,1,0,1,0,0
+420,5,5.4,Netherlands,Europe & Central Asia,High income,9;16;12,9,3,,1,0,1,Economy & finance;Governance;Individual & collective action;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,1,0,1
+421,1,1.3,India,South Asia,Low & middle income,,,0,,1,0,1,,Modelling / quantitative;Conceptual / policy analysis,,0,0,0,0,0,0,0
+422,5,5.5,Indonesia,East Asia & Pacific,Low & middle income,9,9,1,,0,0,0,,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,0
+423,3,3.3,Kenya,Sub-Saharan Africa,Low & middle income,13;7;8;9,13,4,,0,1,0,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,1,0,0,1,1,0,0
+424,3,3.4,Netherlands,Europe & Central Asia,High income,13;15;2,13,3,,0,0,0,,Review / synthesis,Energy decarbonization & climate,0,1,0,1,0,1,0
+425,2,2.3,Kenya,Sub-Saharan Africa,Low & middle income,10;13,10,2,,0,1,0,Governance,Conceptual / policy analysis,Sustainable & just economies,0,0,0,1,1,0,0
+426,3,3.2,Iran,Middle East & North Africa,Low & middle income,13;2,13,2,,1,0,1,Economy & finance;Individual & collective action,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,1,0,1,0,0,0
+427,2,2.1,Netherlands,Europe & Central Asia,High income,2,2,1,,0,0,0,Economy & finance,Conceptual / policy analysis,Food systems & nutrition,0,1,0,0,0,0,0
+428,4,4.4,Indonesia,East Asia & Pacific,Low & middle income,3;4,3,2,,0,0,0,,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,0
+429,1,1.5,Netherlands,Europe & Central Asia,High income,12;16,12,2,,1,0,1,Governance,Conceptual / policy analysis,Sustainable & just economies,0,0,0,0,1,0,1
+430,1,1.1,Moldova,Europe & Central Asia,Low & middle income,4;10;11,4,3,4;10;11,1,0,1,,Modelling / quantitative;Conceptual / policy analysis,Human well-being & capabilities,1,0,1,0,1,0,0
+431,3,3.5,Netherlands,Europe & Central Asia,High income,13,13,1,,1,1,1,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+432,3,3.2,Sweden,Europe & Central Asia,High income,13;16,13,2,11;13;16,1,1,1,Individual & collective action,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,1
+433,4,4.2,Ghana,Sub-Saharan Africa,Low & middle income,3,3,1,,0,0,0,Individual & collective action,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,0
+434,1,1.1,China,East Asia & Pacific,Low & middle income,,,0,,1,1,0,,Modelling / quantitative,,0,0,0,0,0,0,0
+435,1,1.4,Brazil,Latin America & Caribbean,Low & middle income,13;16,13,2,,1,1,1,,Qualitative / case study,Energy decarbonization & climate,0,0,0,1,0,0,1
+436,2,2.5,Netherlands,Europe & Central Asia,High income,12,12,1,,1,0,1,Economy & finance,Qualitative / case study,Sustainable & just economies,0,0,0,0,1,0,0
+437,2,2.3,Ghana,Sub-Saharan Africa,Low & middle income,13;14,13,2,,0,1,0,Individual & collective action,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,1,0
+438,3,3.5,Ghana,Sub-Saharan Africa,Low & middle income,13;16,13,2,,0,1,0,,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,1
+439,2,2.2,United States,North America,High income,9;6;15;14,9,4,,0,0,0,Science & technology,Modelling / quantitative;Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,1,0
+440,1,1.1,South Africa,Sub-Saharan Africa,Low & middle income,8;16;10,8,3,10,1,0,0,Economy & finance;Governance,Qualitative / case study,Sustainable & just economies,0,0,0,0,1,0,1
+441,5,5.5,Indonesia,East Asia & Pacific,Low & middle income,4,4,1,,0,0,0,Capacity building,,Human well-being & capabilities,0,0,1,0,0,0,0
+442,2,2.1,Italy,Europe & Central Asia,High income,2;13;12,2,3,,0,1,0,Economy & finance;Governance,Modelling / quantitative,Food systems & nutrition,0,1,0,1,1,0,0
+443,1,1.1,Estonia,Europe & Central Asia,High income,4;16;12;13,4,4,,1,0,1,Capacity building;Governance,Qualitative / case study,Human well-being & capabilities,0,0,1,1,1,0,1
+444,1,1.2,Germany,Europe & Central Asia,High income,7;17;4,7,3,,1,1,1,Capacity building;Individual & collective action,Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,0,0,1
+445,3,3.2,Austria,Europe & Central Asia,High income,13;15;16,13,3,13;15;16;17,1,0,0,Economy & finance;Governance,Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,1,1
+446,1,1.1,Turkey,Middle East & North Africa,Low & middle income,12;5,12,2,5;12,1,0,1,,Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,0,0,1,0,1,0,0
+447,3,3.3,Thailand,East Asia & Pacific,Low & middle income,13;7;10,13,3,,0,0,0,Economy & finance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,1,0,0
+448,2,2.4,Netherlands,Europe & Central Asia,High income,15;11,15,2,,0,0,0,,Qualitative / case study;Conceptual / policy analysis,Environmental commons,1,0,0,0,0,1,0
+449,4,4.4,Ghana,Sub-Saharan Africa,Low & middle income,3,3,1,,0,0,0,,Review / synthesis,Human well-being & capabilities,0,0,1,0,0,0,0
+450,3,3.5,South Africa,Sub-Saharan Africa,Low & middle income,13;8;17,13,3,,1,0,1,Economy & finance,,Energy decarbonization & climate,0,0,0,1,1,0,1
+451,2,2.4,Netherlands,Europe & Central Asia,High income,7;8;11,7,3,,0,0,0,Economy & finance,Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,1,0,0
+452,1,1.2,Romania,Europe & Central Asia,High income,12;16,12,2,,0,0,1,Economy & finance;Governance,Qualitative / case study;Conceptual / policy analysis,Sustainable & just economies,0,0,0,0,1,0,1
+453,3,3.2,South Africa,Sub-Saharan Africa,Low & middle income,2;13;5,2,3,,0,0,0,Governance,Qualitative / case study;Conceptual / policy analysis,Food systems & nutrition,0,1,1,1,0,0,0
+454,5,5.5,United Kingdom,Europe & Central Asia,High income,9;4,9,2,4;9;12,1,0,1,Capacity building;Science & technology,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,1,0,0,0,0
+455,3,3.4,Netherlands,Europe & Central Asia,High income,10,10,1,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+457,3,3.5,South Africa,Sub-Saharan Africa,Low & middle income,7;13;16;12,7,4,,0,1,0,Governance,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,1,0,1
+458,1,1.4,Netherlands,Europe & Central Asia,High income,,,0,,1,1,1,,Conceptual / policy analysis,,0,0,0,0,0,0,0
+459,5,5.5,South Africa,Sub-Saharan Africa,Low & middle income,9;16;17;4,9,4,4;9;16,1,0,1,Economy & finance;Governance;Science & technology,Conceptual / policy analysis,Urban & infrastructure,1,0,1,0,0,0,1
+460,1,1.3,Saudi Arabia,Middle East & North Africa,High income,12;16;8,12,3,8;12,1,0,1,Economy & finance;Governance,Modelling / quantitative;Conceptual / policy analysis,Sustainable & just economies,0,0,0,0,1,0,1
+461,2,2.3,Kuwait,Middle East & North Africa,High income,6;16,6,2,,0,0,0,Governance;Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,1
+462,1,1.3,United Kingdom,Europe & Central Asia,High income,13;12,13,2,12;13,1,0,1,Governance,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,1,0,0
+463,4,4.2,Belgium,Europe & Central Asia,High income,3;13,3,2,,0,0,0,,Modelling / quantitative;Qualitative / case study;Review / synthesis,Human well-being & capabilities,0,0,1,1,0,0,0
+464,2,2.5,Australia,East Asia & Pacific,High income,11;13;16,11,3,,0,0,0,Governance,Qualitative / case study;Conceptual / policy analysis,Urban & infrastructure,1,0,0,1,0,0,1
+465,2,2.4,Australia,East Asia & Pacific,High income,11,11,1,11,1,0,1,,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,0
+466,5,5.3,Australia,East Asia & Pacific,High income,16;9,16,2,,1,1,0,Economy & finance;Governance;Science & technology,Modelling / quantitative;Conceptual / policy analysis,Governance & partnerships,1,0,0,0,0,0,1
+467,1,1.4,Australia,East Asia & Pacific,High income,8;16;13,8,3,,1,0,1,,,Sustainable & just economies,0,0,0,1,1,0,1
+468,1,1.2,Finland,Europe & Central Asia,High income,16;13;15,16,3,,0,0,0,Governance,,Governance & partnerships,0,0,0,1,0,1,1
+469,1,1.4,Pakistan,South Asia,Low & middle income,16;5;13;2;17;1;4,16,7,1;2;4;5,1,0,1,Economy & finance;Governance,Modelling / quantitative;Conceptual / policy analysis,Governance & partnerships,0,1,1,1,0,0,1
+470,2,2.2,Burkina Faso,Sub-Saharan Africa,Low & middle income,15;3;12,15,3,,0,0,0,,,Environmental commons,0,0,1,0,1,1,0
+471,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,1,0,1,Economy & finance;Governance,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+472,4,4.4,Netherlands,Europe & Central Asia,High income,3;8;5,3,3,3;5;8,0,1,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+473,5,5.5,Netherlands,Europe & Central Asia,High income,16;9,16,2,,0,0,0,Governance;Science & technology,Conceptual / policy analysis,Governance & partnerships,1,0,0,0,0,0,1
+474,4,4.5,Netherlands,Europe & Central Asia,High income,3,3,1,3,1,0,0,Capacity building,,Human well-being & capabilities,0,0,1,0,0,0,0
+475,5,5.3,Netherlands,Europe & Central Asia,High income,16;15,16,2,,0,0,0,Governance;Individual & collective action,Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,1,1
+476,3,3.2,Ghana,Sub-Saharan Africa,Low & middle income,15,15,1,,0,0,0,Individual & collective action,Modelling / quantitative;Qualitative / case study,Environmental commons,0,0,0,0,0,1,0
+477,1,1.1,China,East Asia & Pacific,Low & middle income,9;11;8,9,3,,1,1,1,Science & technology,Modelling / quantitative,Urban & infrastructure,1,0,0,0,1,0,0
+478,3,3.5,Netherlands,Europe & Central Asia,High income,13,13,1,,1,0,1,Economy & finance;Governance,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+479,5,5.5,China,East Asia & Pacific,Low & middle income,8;13;7;9;16;6;15,8,7,7;8;13,1,1,1,Economy & finance;Governance;Science & technology,Modelling / quantitative;Conceptual / policy analysis,Sustainable & just economies,1,0,0,1,1,1,1
+480,3,3.3,Spain,Europe & Central Asia,High income,13;8;3;16,13,4,,1,1,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,1,1,1,0,1
+481,2,2.2,China,East Asia & Pacific,Low & middle income,15;10;12,15,3,,0,0,0,,Conceptual / policy analysis,Environmental commons,0,0,0,0,1,1,0
+482,2,2.5,Netherlands,Europe & Central Asia,High income,12,12,1,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+483,2,2.2,Spain,Europe & Central Asia,High income,7;11;13,7,3,7;11;13,1,1,1,Governance;Individual & collective action,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,0,0
+484,2,2.5,China,East Asia & Pacific,Low & middle income,13,13,1,,0,0,0,Individual & collective action,,Energy decarbonization & climate,0,0,0,1,0,0,0
+485,3,3.3,Germany,Europe & Central Asia,High income,7;12;10;13,7,4,,1,0,1,,Review / synthesis,Energy decarbonization & climate,0,0,0,1,1,0,0
+486,3,3.5,Germany,Europe & Central Asia,High income,13;16,13,2,,1,1,1,Governance,Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,1
+487,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,1,0,,Review / synthesis,Energy decarbonization & climate,0,0,0,1,0,0,0
+488,2,2.4,China,East Asia & Pacific,Low & middle income,7,7,1,,0,1,0,,Modelling / quantitative;Qualitative / case study;Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+489,2,2.5,Netherlands,Europe & Central Asia,High income,12,12,1,12,1,0,1,Economy & finance;Governance,,Sustainable & just economies,0,0,0,0,1,0,0
+490,1,1.4,Canada,North America,High income,15;16;8;4,15,4,,1,0,1,Capacity building;Governance,Conceptual / policy analysis,Environmental commons,0,0,1,0,1,1,1
+491,2,2.5,Germany,Europe & Central Asia,High income,8;12;5;10;1,8,5,,0,0,0,Economy & finance;Individual & collective action,Qualitative / case study,Sustainable & just economies,0,0,1,0,1,0,0
+492,4,4.4,Netherlands,Europe & Central Asia,High income,3,3,1,,0,1,0,,Qualitative / case study;Review / synthesis,Human well-being & capabilities,0,0,1,0,0,0,0
+493,2,2.1,United States,North America,High income,7;2;12;13;6;11;15,7,7,,0,1,0,Individual & collective action,Modelling / quantitative;Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,1,1,0,1,1,1,0
+494,4,4.4,Netherlands,Europe & Central Asia,High income,3,3,1,,0,0,0,,Qualitative / case study;Review / synthesis,Human well-being & capabilities,0,0,1,0,0,0,0
+495,4,4.5,China,East Asia & Pacific,Low & middle income,13;10;3,13,3,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,1,1,1,0,0
+496,4,4.5,China,East Asia & Pacific,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+497,4,4.5,France,Europe & Central Asia,High income,3;12;16,3,3,,1,0,1,,Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,1,0,1
+498,3,3.2,Netherlands,Europe & Central Asia,High income,15;13;14,15,3,,1,0,1,Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Environmental commons,0,0,0,1,0,1,0
+499,5,5.3,Germany,Europe & Central Asia,High income,14;16;15,14,3,,1,0,1,,Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,1
+500,4,4.5,United States,North America,High income,3;2;16,3,3,,1,1,1,Individual & collective action,Qualitative / case study;Conceptual / policy analysis,Human well-being & capabilities,0,1,1,0,0,0,1
+501,2,2.4,Saudi Arabia,Middle East & North Africa,High income,3;11;4;13;7;10,3,6,,1,0,1,,Modelling / quantitative,Human well-being & capabilities,1,0,1,1,1,0,0
+502,4,4.4,Netherlands,Europe & Central Asia,High income,12;4,12,2,,0,0,0,,,Sustainable & just economies,0,0,1,0,1,0,0
+503,5,5.2,Brazil,Latin America & Caribbean,Low & middle income,4;9;13,4,3,,0,0,0,Science & technology,,Human well-being & capabilities,1,0,1,1,0,0,0
+504,5,5.5,Nigeria,Sub-Saharan Africa,Low & middle income,7;9;11,7,3,7;11,1,0,1,Science & technology,Modelling / quantitative;Qualitative / case study;Review / synthesis;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,0,0
+505,1,1.2,Indonesia,East Asia & Pacific,Low & middle income,17,17,1,17,1,0,1,Capacity building;Governance;Individual & collective action,Modelling / quantitative;Qualitative / case study,Governance & partnerships,0,0,0,0,0,0,1
+506,3,3.2,United States,North America,High income,11;10;13,11,3,,1,0,1,Individual & collective action,Qualitative / case study,Urban & infrastructure,1,0,0,1,1,0,0
+507,1,1.1,Pakistan,South Asia,Low & middle income,13;12;7;6,13,4,6;7;9;11;12;13;14,1,0,0,Science & technology,,Energy decarbonization & climate,0,0,0,1,1,1,0
+508,2,2.3,Netherlands,Europe & Central Asia,High income,7;16,7,2,,1,0,1,Governance,,Energy decarbonization & climate,0,0,0,1,0,0,1
+509,2,2.4,Germany,Europe & Central Asia,High income,7;11,7,2,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,1,0,0,1,0,0,0
+510,1,1.4,Austria,Europe & Central Asia,High income,12,12,1,,1,0,0,,Modelling / quantitative,Sustainable & just economies,0,0,0,0,1,0,0
+511,3,3.3,India,South Asia,Low & middle income,13;7,13,2,,1,0,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+513,2,2.2,Netherlands,Europe & Central Asia,High income,15;2,15,2,12;15,1,0,1,,Qualitative / case study;Conceptual / policy analysis,Environmental commons,0,1,0,0,0,1,0
+514,5,5.1,Netherlands,Europe & Central Asia,High income,6;9,6,2,,0,0,0,Science & technology,,Environmental commons,1,0,0,0,0,1,0
+515,1,1.3,China,East Asia & Pacific,Low & middle income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+516,1,1.1,Japan,East Asia & Pacific,High income,17,17,1,,1,0,1,,,Governance & partnerships,0,0,0,0,0,0,1
+517,2,2.5,Germany,Europe & Central Asia,High income,8;12,8,2,,1,0,1,,,Sustainable & just economies,0,0,0,0,1,0,0
+518,3,3.3,Taiwan,East Asia & Pacific,High income,13;7,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+519,4,4.2,Ghana,Sub-Saharan Africa,Low & middle income,3;16,3,2,,0,0,0,Governance,,Human well-being & capabilities,0,0,1,0,0,0,1
+520,4,4.2,Netherlands,Europe & Central Asia,High income,3;16;4,3,3,,0,0,0,Governance,,Human well-being & capabilities,0,0,1,0,0,0,1
+521,1,1.2,Netherlands,Europe & Central Asia,High income,17,17,1,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+522,1,1.1,Netherlands,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+523,2,2.4,Germany,Europe & Central Asia,High income,11;7;13,11,3,,0,0,0,,,Urban & infrastructure,1,0,0,1,0,0,0
+524,1,1.1,Netherlands,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+525,2,2.4,Germany,Europe & Central Asia,High income,7;11,7,2,,0,0,0,,,Energy decarbonization & climate,1,0,0,1,0,0,0
+526,2,2.1,Netherlands,Europe & Central Asia,High income,2,2,1,,0,1,0,,Review / synthesis,Food systems & nutrition,0,1,0,0,0,0,0
+527,5,5.3,Netherlands,Europe & Central Asia,High income,9;16,9,2,,0,0,0,Governance,,Urban & infrastructure,1,0,0,0,0,0,1
+528,1,1.1,Uganda,Sub-Saharan Africa,Low & middle income,5,5,1,,1,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+529,1,1.2,Netherlands,Europe & Central Asia,High income,6;17;16,6,3,,1,0,0,,,Environmental commons,0,0,0,0,0,1,1
+530,5,5.1,India,South Asia,Low & middle income,9,9,1,,0,0,0,Science & technology,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+531,4,4.2,Belgium,Europe & Central Asia,High income,16;6,16,2,,0,0,0,Governance,,Governance & partnerships,0,0,0,0,0,1,1
+532,4,4.3,Netherlands,Europe & Central Asia,High income,3,3,1,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+533,4,4.5,Netherlands,Europe & Central Asia,High income,3;5,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+534,3,3.2,Ghana,Sub-Saharan Africa,Low & middle income,13;16,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+535,1,1.2,Italy,Europe & Central Asia,High income,17;4,17,2,,1,0,0,,,Governance & partnerships,0,0,1,0,0,0,1
+536,2,2.5,United Kingdom,Europe & Central Asia,High income,8;7;12,8,3,,0,0,0,,,Sustainable & just economies,0,0,0,1,1,0,0
+537,4,4.3,Netherlands,Europe & Central Asia,High income,3,3,1,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+538,1,1.5,China,East Asia & Pacific,Low & middle income,,,0,,1,0,1,,Conceptual / policy analysis,,0,0,0,0,0,0,0
+539,4,4.3,Netherlands,Europe & Central Asia,High income,3,3,1,,0,0,0,,Modelling / quantitative;Qualitative / case study,Human well-being & capabilities,0,0,1,0,0,0,0
+540,1,1.2,Netherlands,Europe & Central Asia,High income,17,17,1,,1,1,1,,,Governance & partnerships,0,0,0,0,0,0,1
+541,1,1.1,Netherlands,Europe & Central Asia,High income,13,13,1,,1,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+542,3,3.5,Ghana,Sub-Saharan Africa,Low & middle income,16,16,1,,0,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+543,3,3.3,Germany,Europe & Central Asia,High income,13,13,1,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+544,4,4.2,Netherlands,Europe & Central Asia,High income,16;3,16,2,,0,0,0,Governance,,Governance & partnerships,0,0,1,0,0,0,1
+545,2,2.2,Netherlands,Europe & Central Asia,High income,15;14,15,2,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+546,2,2.2,Netherlands,Europe & Central Asia,High income,15,15,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+547,3,3.4,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+548,2,2.3,Switzerland,Europe & Central Asia,High income,16,16,1,,0,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+549,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+550,4,4.4,United States,North America,High income,3;4,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+551,1,1.1,Netherlands,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+552,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+553,5,5.5,Netherlands,Europe & Central Asia,High income,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+554,5,5.1,Taiwan,East Asia & Pacific,High income,9;7,9,2,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,1,0,0,0
+555,2,2.1,Indonesia,East Asia & Pacific,Low & middle income,7;11,7,2,,0,1,0,,,Energy decarbonization & climate,1,0,0,1,0,0,0
+556,1,1.1,Netherlands,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+557,5,5.4,Netherlands,Europe & Central Asia,High income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+558,1,1.4,Netherlands,Europe & Central Asia,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+559,3,3.5,China,East Asia & Pacific,Low & middle income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+560,2,2.1,Netherlands,Europe & Central Asia,High income,6;7,6,2,,0,1,0,,,Environmental commons,0,0,0,1,0,1,0
+561,1,1.1,Netherlands,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+562,2,2.4,Germany,Europe & Central Asia,High income,11,11,1,,0,0,0,,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+563,2,2.4,Netherlands,Europe & Central Asia,High income,7;11,7,2,,0,0,0,,Modelling / quantitative;Conceptual / policy analysis,Energy decarbonization & climate,1,0,0,1,0,0,0
+564,4,4.2,Brazil,Latin America & Caribbean,Low & middle income,14;16,14,2,14,0,0,0,Governance,Modelling / quantitative,Environmental commons,0,0,0,0,0,1,1
+565,1,1.1,Brazil,Latin America & Caribbean,Low & middle income,14;9,14,2,14,1,0,1,,,Environmental commons,1,0,0,0,0,1,0
+566,1,1.2,Brazil,Latin America & Caribbean,Low & middle income,17,17,1,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+567,2,2.4,Germany,Europe & Central Asia,High income,11,11,1,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+568,3,3.1,Netherlands,Europe & Central Asia,High income,13,13,1,,0,1,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+569,3,3.2,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+570,2,2.2,France,Europe & Central Asia,High income,15,15,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+571,1,1.1,Nigeria,Sub-Saharan Africa,Low & middle income,17,17,1,,1,0,0,Economy & finance,,Governance & partnerships,0,0,0,0,0,0,1
+572,1,1.1,Nigeria,Sub-Saharan Africa,Low & middle income,8;17;1,8,3,,1,1,0,Governance,,Sustainable & just economies,0,0,1,0,1,0,1
+573,2,2.3,Ghana,Sub-Saharan Africa,Low & middle income,2;8,2,2,,0,1,0,,Review / synthesis,Food systems & nutrition,0,1,0,0,1,0,0
+574,2,2.2,Unknown,Unknown,Unknown,11;15;10,11,3,,0,0,0,,,Urban & infrastructure,1,0,0,0,1,1,0
+575,1,1.1,India,South Asia,Low & middle income,11;1,11,2,,1,1,0,,Modelling / quantitative,Urban & infrastructure,1,0,1,0,0,0,0
+576,2,2.4,India,South Asia,Low & middle income,11;12;16,11,3,,0,0,0,,,Urban & infrastructure,1,0,0,0,1,0,1
+577,4,4.3,China,East Asia & Pacific,Low & middle income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+578,2,2.3,Netherlands,Europe & Central Asia,High income,6,6,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+579,4,4.5,Netherlands,Europe & Central Asia,High income,3;12,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+580,5,5.3,China,East Asia & Pacific,Low & middle income,16;6;9,16,3,,0,0,0,Governance,,Governance & partnerships,1,0,0,0,0,1,1
+581,1,1.4,Bulgaria,Europe & Central Asia,High income,10,10,1,,1,0,1,,,Sustainable & just economies,0,0,0,0,1,0,0
+582,1,1.2,Unknown,Unknown,Unknown,17,17,1,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+583,3,3.5,United States,North America,High income,13;16,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+584,4,4.2,Netherlands,Europe & Central Asia,High income,16,16,1,,0,0,0,Governance,Review / synthesis,Governance & partnerships,0,0,0,0,0,0,1
+585,3,3.3,South Korea,East Asia & Pacific,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+586,1,1.1,Unknown,Unknown,Unknown,10,10,1,,1,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+587,5,5.2,Netherlands,Europe & Central Asia,High income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+588,2,2.3,India,South Asia,Low & middle income,6,6,1,,0,0,0,,Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+589,3,3.2,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+590,1,1.4,India,South Asia,Low & middle income,7,7,1,,1,0,1,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+591,1,1.4,Netherlands,Europe & Central Asia,High income,16;10,16,2,,1,0,1,,,Governance & partnerships,0,0,0,0,1,0,1
+592,3,3.5,Netherlands,Europe & Central Asia,High income,16,16,1,,0,0,0,,Conceptual / policy analysis,Governance & partnerships,0,0,0,0,0,0,1
+593,5,5.5,Indonesia,East Asia & Pacific,Low & middle income,3;9,3,2,,1,0,1,Science & technology,,Human well-being & capabilities,1,0,1,0,0,0,0
+594,2,2.2,United States,North America,High income,15;2;3,15,3,,0,0,0,,,Environmental commons,0,1,1,0,0,1,0
+595,2,2.4,Unknown,Unknown,Unknown,11,11,1,,0,0,0,,Conceptual / policy analysis,Urban & infrastructure,1,0,0,0,0,0,0
+596,1,1.1,Netherlands,Europe & Central Asia,High income,16;12,16,2,,1,1,0,,,Governance & partnerships,0,0,0,0,1,0,1
+597,5,5.5,South Africa,Sub-Saharan Africa,Low & middle income,9;15,9,2,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,1,0
+598,1,1.1,India,South Asia,Low & middle income,,,0,,1,0,0,,Conceptual / policy analysis,,0,0,0,0,0,0,0
+599,3,3.5,India,South Asia,Low & middle income,13;12;16,13,3,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,1,0,1
+600,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+601,5,5.2,Netherlands,Europe & Central Asia,High income,16;17;9,16,3,,0,0,0,Individual & collective action,Qualitative / case study,Governance & partnerships,1,0,0,0,0,0,1
+602,2,2.5,Slovakia,Europe & Central Asia,High income,12;8,12,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+603,3,3.5,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+604,3,3.2,India,South Asia,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+605,1,1.2,Unknown,Unknown,Unknown,17,17,1,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+606,1,1.5,Unknown,Unknown,Unknown,,,0,,1,0,1,,Conceptual / policy analysis,,0,0,0,0,0,0,0
+607,2,2.4,China,East Asia & Pacific,Low & middle income,12;14;11,12,3,,1,0,0,,,Sustainable & just economies,1,0,0,0,1,1,0
+608,2,2.1,China,East Asia & Pacific,Low & middle income,7,7,1,,0,1,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+609,1,1.5,Portugal,Europe & Central Asia,High income,2,2,1,,1,0,1,,Conceptual / policy analysis,Food systems & nutrition,0,1,0,0,0,0,0
+610,2,2.3,Netherlands,Europe & Central Asia,High income,5;16,5,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,1
+611,5,5.5,Unknown,Unknown,Unknown,10;9,10,2,,1,0,1,Science & technology,,Sustainable & just economies,1,0,0,0,1,0,0
+612,3,3.4,India,South Asia,Low & middle income,13;16,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+613,3,3.5,Netherlands,Europe & Central Asia,High income,13;16,13,2,,0,1,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+614,1,1.1,Unknown,Unknown,Unknown,11,11,1,,1,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+615,4,4.5,Indonesia,East Asia & Pacific,Low & middle income,3,3,1,,1,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+616,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+617,3,3.1,India,South Asia,Low & middle income,13;1;8,13,3,,0,1,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,1,1,1,0,0
+618,4,4.4,Netherlands,Europe & Central Asia,High income,3;9;12,3,3,,0,0,0,,,Human well-being & capabilities,1,0,1,0,1,0,0
+619,4,4.4,Ghana,Sub-Saharan Africa,Low & middle income,3;5;6,3,3,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,1,0
+620,2,2.3,India,South Asia,Low & middle income,1;8,1,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+621,1,1.4,Netherlands,Europe & Central Asia,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+622,3,3.4,India,South Asia,Low & middle income,10;13;6,10,3,,0,0,0,,Review / synthesis,Sustainable & just economies,0,0,0,1,1,1,0
+623,5,5.4,China,East Asia & Pacific,Low & middle income,11;9;6;13,11,4,,0,0,0,,,Urban & infrastructure,1,0,0,1,0,1,0
+624,3,3.5,Netherlands,Europe & Central Asia,High income,7;13,7,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+625,4,4.2,Belgium,Europe & Central Asia,High income,16;6,16,2,,0,0,0,Governance,Qualitative / case study,Governance & partnerships,0,0,0,0,0,1,1
+626,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+627,5,5.5,Netherlands,Europe & Central Asia,High income,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+628,1,1.2,Netherlands,Europe & Central Asia,High income,17,17,1,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+629,2,2.3,United Kingdom,Europe & Central Asia,High income,7,7,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+630,4,4.3,India,South Asia,Low & middle income,3;4,3,2,,0,0,0,,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+631,2,2.2,India,South Asia,Low & middle income,15;1;2;5;8;13,15,6,,0,0,0,,,Environmental commons,0,1,1,1,1,1,0
+632,1,1.4,Italy,Europe & Central Asia,High income,15,15,1,,1,0,1,,,Environmental commons,0,0,0,0,0,1,0
+633,1,1.3,Netherlands,Europe & Central Asia,High income,,,0,,1,0,0,,Modelling / quantitative,,0,0,0,0,0,0,0
+635,3,3.2,India,South Asia,Low & middle income,13;2,13,2,,0,0,0,,,Energy decarbonization & climate,0,1,0,1,0,0,0
+636,2,2.2,United Kingdom,Europe & Central Asia,High income,5;7;15,5,3,,0,0,0,,,Human well-being & capabilities,0,0,1,1,0,1,0
+637,1,1.1,Unknown,Unknown,Unknown,7,7,1,,1,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+638,5,5.5,Nigeria,Sub-Saharan Africa,Low & middle income,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+639,2,2.2,United States,North America,High income,15;6,15,2,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+640,1,1.5,Netherlands,Europe & Central Asia,High income,16,16,1,,1,0,1,,,Governance & partnerships,0,0,0,0,0,0,1
+641,5,5.4,Ghana,Sub-Saharan Africa,Low & middle income,9;13,9,2,,0,0,0,,,Urban & infrastructure,1,0,0,1,0,0,0
+642,3,3.5,United Kingdom,Europe & Central Asia,High income,13;17,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+643,2,2.2,United Kingdom,Europe & Central Asia,High income,15;11,15,2,,0,1,0,,,Environmental commons,1,0,0,0,0,1,0
+644,5,5.4,Ghana,Sub-Saharan Africa,Low & middle income,9,9,1,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+645,4,4.5,Unknown,Unknown,Unknown,3;13,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,1,0,0,0
+646,1,1.3,China,East Asia & Pacific,Low & middle income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+647,2,2.5,Unknown,Unknown,Unknown,4;3;8,4,3,,0,0,0,Capacity building,,Human well-being & capabilities,0,0,1,0,1,0,0
+648,3,3.5,Brazil,Latin America & Caribbean,Low & middle income,13;16,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+649,3,3.3,Australia,East Asia & Pacific,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+650,2,2.4,United Kingdom,Europe & Central Asia,High income,11;12,11,2,,0,0,0,,,Urban & infrastructure,1,0,0,0,1,0,0
+651,3,3.3,Unknown,Unknown,Unknown,13,13,1,,1,0,1,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+652,4,4.1,Indonesia,East Asia & Pacific,Low & middle income,3,3,1,,0,1,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+653,2,2.4,Unknown,Unknown,Unknown,11,11,1,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+654,2,2.2,Indonesia,East Asia & Pacific,Low & middle income,15;16,15,2,,0,0,0,,,Environmental commons,0,0,0,0,0,1,1
+655,4,4.1,Indonesia,East Asia & Pacific,Low & middle income,3;2,3,2,,0,1,0,,,Human well-being & capabilities,0,1,1,0,0,0,0
+656,1,1.3,China,East Asia & Pacific,Low & middle income,14;16,14,2,14,1,0,1,,,Environmental commons,0,0,0,0,0,1,1
+657,4,4.1,United States,North America,High income,7;3,7,2,,1,1,0,,,Energy decarbonization & climate,0,0,1,1,0,0,0
+658,3,3.3,China,East Asia & Pacific,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+659,3,3.3,Nepal,South Asia,Low & middle income,13,13,1,,1,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+660,5,5.5,China,East Asia & Pacific,Low & middle income,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+661,4,4.4,Indonesia,East Asia & Pacific,Low & middle income,10;3;16,10,3,,0,0,0,,Review / synthesis,Sustainable & just economies,0,0,1,0,1,0,1
+662,4,4.4,United States,North America,High income,7;3,7,2,,0,0,0,,,Energy decarbonization & climate,0,0,1,1,0,0,0
+663,2,2.3,Indonesia,East Asia & Pacific,Low & middle income,13;15,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,1,0
+664,2,2.1,India,South Asia,Low & middle income,2,2,1,,1,1,1,,,Food systems & nutrition,0,1,0,0,0,0,0
+665,3,3.3,India,South Asia,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+666,3,3.5,India,South Asia,Low & middle income,7,7,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+667,4,4.4,Indonesia,East Asia & Pacific,Low & middle income,3;10,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+668,3,3.3,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+669,3,3.4,India,South Asia,Low & middle income,4;13;8,4,3,,0,0,0,,,Human well-being & capabilities,0,0,1,1,1,0,0
+670,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+671,3,3.2,India,South Asia,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+672,1,1.3,India,South Asia,Low & middle income,8,8,1,8,1,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+673,2,2.5,Unknown,Unknown,Unknown,12;8,12,2,,1,0,1,,,Sustainable & just economies,0,0,0,0,1,0,0
+674,3,3.3,Unknown,Unknown,Unknown,13;1,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,1,1,0,0,0
+675,3,3.3,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+676,4,4.4,China,East Asia & Pacific,Low & middle income,3;12;13,3,3,,0,0,0,,,Human well-being & capabilities,0,0,1,1,1,0,0
+677,3,3.1,China,East Asia & Pacific,Low & middle income,,,0,,0,1,0,,Modelling / quantitative,,0,0,0,0,0,0,0
+678,4,4.5,Finland,Europe & Central Asia,High income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+679,2,2.5,Unknown,Unknown,Unknown,3;8;12,3,3,,0,0,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+680,1,1.4,Germany,Europe & Central Asia,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+681,2,2.1,Sweden,Europe & Central Asia,High income,2;16;6;13,2,4,,1,1,1,,,Food systems & nutrition,0,1,0,1,0,1,1
+682,4,4.4,China,East Asia & Pacific,Low & middle income,3;13,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,1,0,0,0
+683,2,2.1,China,East Asia & Pacific,Low & middle income,6,6,1,,0,1,0,,,Environmental commons,0,0,0,0,0,1,0
+684,4,4.5,India,South Asia,Low & middle income,7,7,1,,1,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+685,1,1.1,Netherlands,Europe & Central Asia,High income,4,4,1,,1,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+686,4,4.4,United Kingdom,Europe & Central Asia,High income,3;2,3,2,,0,1,0,,,Human well-being & capabilities,0,1,1,0,0,0,0
+687,3,3.5,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+688,2,2.3,Indonesia,East Asia & Pacific,Low & middle income,10;1;8,10,3,,0,0,0,,,Sustainable & just economies,0,0,1,0,1,0,0
+689,2,2.3,Belgium,Europe & Central Asia,High income,10,10,1,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+690,1,1.3,Switzerland,Europe & Central Asia,High income,,,0,,1,1,0,,,,0,0,0,0,0,0,0
+691,1,1.3,Finland,Europe & Central Asia,High income,14,14,1,,1,0,0,,Qualitative / case study,Environmental commons,0,0,0,0,0,1,0
+692,1,1.3,Germany,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+693,2,2.3,Unknown,Unknown,Unknown,1;11,1,2,,0,0,0,,,Human well-being & capabilities,1,0,1,0,0,0,0
+694,2,2.1,Netherlands,Europe & Central Asia,High income,7,7,1,,0,1,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+695,2,2.1,Unknown,Unknown,Unknown,13;2;6;7,13,4,,0,1,0,,Modelling / quantitative,Energy decarbonization & climate,0,1,0,1,0,1,0
+696,5,5.3,Indonesia,East Asia & Pacific,Low & middle income,16;9,16,2,,0,0,0,Governance,,Governance & partnerships,1,0,0,0,0,0,1
+697,1,1.2,Unknown,Unknown,Unknown,17,17,1,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+698,2,2.3,Unknown,Unknown,Unknown,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+699,4,4.5,China,East Asia & Pacific,Low & middle income,3,3,1,,1,1,1,,,Human well-being & capabilities,0,0,1,0,0,0,0
+700,5,5.4,Unknown,Unknown,Unknown,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+701,5,5.4,Unknown,Unknown,Unknown,9,9,1,,1,1,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+702,3,3.4,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+703,1,1.4,Italy,Europe & Central Asia,High income,1,1,1,,1,0,1,,,Human well-being & capabilities,0,0,1,0,0,0,0
+704,1,1.3,Germany,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+705,3,3.2,India,South Asia,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+706,1,1.4,Italy,Europe & Central Asia,High income,8,8,1,,1,0,1,,,Sustainable & just economies,0,0,0,0,1,0,0
+707,4,4.4,India,South Asia,Low & middle income,3,3,1,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+708,4,4.2,China,East Asia & Pacific,Low & middle income,16,16,1,,0,0,0,Governance,,Governance & partnerships,0,0,0,0,0,0,1
+709,4,4.2,Netherlands,Europe & Central Asia,High income,16;6,16,2,,0,0,0,Governance,,Governance & partnerships,0,0,0,0,0,1,1
+710,1,1.2,Unknown,Unknown,Unknown,17,17,1,,1,0,1,,,Governance & partnerships,0,0,0,0,0,0,1
+711,3,3.2,Unknown,Unknown,Unknown,4;13,4,2,,0,0,0,Capacity building,,Human well-being & capabilities,0,0,1,1,0,0,0
+712,3,3.3,China,East Asia & Pacific,Low & middle income,13;7,13,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+713,2,2.3,India,South Asia,Low & middle income,8;1;2,8,3,,0,0,0,,,Sustainable & just economies,0,1,1,0,1,0,0
+714,3,3.5,Unknown,Unknown,Unknown,7,7,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+715,3,3.5,Denmark,Europe & Central Asia,High income,10;13,10,2,,0,0,0,,,Sustainable & just economies,0,0,0,1,1,0,0
+716,3,3.5,South Korea,East Asia & Pacific,High income,7;13;16,7,3,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+717,1,1.4,India,South Asia,Low & middle income,4,4,1,4,1,0,1,,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+718,1,1.2,Spain,Europe & Central Asia,High income,17;11;16;14,17,4,,1,0,0,,,Governance & partnerships,1,0,0,0,0,1,1
+719,5,5.4,Unknown,Unknown,Unknown,9,9,1,,1,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+720,2,2.1,China,East Asia & Pacific,Low & middle income,2,2,1,,0,1,0,,,Food systems & nutrition,0,1,0,0,0,0,0
+721,4,4.5,United States,North America,High income,3;6;9,3,3,,0,0,0,,,Human well-being & capabilities,1,0,1,0,0,1,0
+722,1,1.4,Indonesia,East Asia & Pacific,Low & middle income,4,4,1,,1,0,1,,Conceptual / policy analysis,Human well-being & capabilities,0,0,1,0,0,0,0
+723,1,1.4,India,South Asia,Low & middle income,10,10,1,,1,0,1,,,Sustainable & just economies,0,0,0,0,1,0,0
+724,2,2.5,India,South Asia,Low & middle income,12;8,12,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+725,3,3.1,China,East Asia & Pacific,Low & middle income,13,13,1,,0,1,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+726,1,1.1,Ghana,Sub-Saharan Africa,Low & middle income,4,4,1,,1,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+727,1,1.3,Germany,Europe & Central Asia,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+728,1,1.1,Germany,Europe & Central Asia,High income,11;15;17,11,3,,1,0,1,,,Urban & infrastructure,1,0,0,0,0,1,1
+729,1,1.1,Netherlands,Europe & Central Asia,High income,11,11,1,11,1,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+730,4,4.2,Netherlands,Europe & Central Asia,High income,3;16;6,3,3,,0,0,0,Governance,,Human well-being & capabilities,0,0,1,0,0,1,1
+732,4,4.4,China,East Asia & Pacific,Low & middle income,3,3,1,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+733,3,3.4,Poland,Europe & Central Asia,High income,13,13,1,,1,0,1,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+734,4,4.2,Netherlands,Europe & Central Asia,High income,16;3;6,16,3,,0,0,0,Governance,,Governance & partnerships,0,0,1,0,0,1,1
+735,3,3.2,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+736,2,2.4,Netherlands,Europe & Central Asia,High income,11;15,11,2,,0,0,0,,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,1,0
+737,4,4.4,Netherlands,Europe & Central Asia,High income,3;9,3,2,,0,0,0,Science & technology,,Human well-being & capabilities,1,0,1,0,0,0,0
+738,2,2.3,Netherlands,Europe & Central Asia,High income,10,10,1,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+739,2,2.3,Turkey,Middle East & North Africa,Low & middle income,7,7,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+740,4,4.2,Netherlands,Europe & Central Asia,High income,3;16;6,3,3,,0,0,0,Governance,,Human well-being & capabilities,0,0,1,0,0,1,1
+741,2,2.3,Thailand,East Asia & Pacific,Low & middle income,10,10,1,,1,0,1,,,Sustainable & just economies,0,0,0,0,1,0,0
+742,2,2.5,Unknown,Unknown,Unknown,8;12,8,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+743,1,1.4,Germany,Europe & Central Asia,High income,16,16,1,,1,0,1,,,Governance & partnerships,0,0,0,0,0,0,1
+744,3,3.3,Netherlands,Europe & Central Asia,High income,13;11,13,2,,0,0,0,,,Energy decarbonization & climate,1,0,0,1,0,0,0
+745,5,5.4,Ghana,Sub-Saharan Africa,Low & middle income,4,4,1,,0,0,0,Capacity building,,Human well-being & capabilities,0,0,1,0,0,0,0
+746,2,2.4,India,South Asia,Low & middle income,11;15,11,2,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,1,0
+747,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,1,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+748,3,3.5,South Africa,Sub-Saharan Africa,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+749,5,5.4,South Africa,Sub-Saharan Africa,Low & middle income,16,16,1,,0,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+750,3,3.3,United Kingdom,Europe & Central Asia,High income,13;7,13,2,,1,1,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+751,5,5.1,Ireland,Europe & Central Asia,High income,9,9,1,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+752,5,5.3,India,South Asia,Low & middle income,9,9,1,,0,0,0,Governance;Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+753,5,5.3,Uganda,Sub-Saharan Africa,Low & middle income,4;9;16,4,3,,0,0,0,Capacity building;Governance;Science & technology,,Human well-being & capabilities,1,0,1,0,0,0,1
+754,1,1.1,Netherlands,Europe & Central Asia,High income,,,0,,1,1,0,,,,0,0,0,0,0,0,0
+755,2,2.4,Germany,Europe & Central Asia,High income,11;2,11,2,,0,0,0,,,Urban & infrastructure,1,1,0,0,0,0,0
+756,5,5.4,Uganda,Sub-Saharan Africa,Low & middle income,,,0,,0,0,0,,,,0,0,0,0,0,0,0
+757,3,3.3,United Kingdom,Europe & Central Asia,High income,13;7,13,2,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+758,3,3.5,Unknown,Unknown,Unknown,16,16,1,,0,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+759,1,1.2,Germany,Europe & Central Asia,High income,4;13;16;17,4,4,13,1,0,0,Capacity building,,Human well-being & capabilities,0,0,1,1,0,0,1
+760,1,1.5,Germany,Europe & Central Asia,High income,13,13,1,,1,0,1,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+761,2,2.4,India,South Asia,Low & middle income,11,11,1,,0,1,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+762,1,1.4,Netherlands,Europe & Central Asia,High income,16,16,1,,1,0,1,,,Governance & partnerships,0,0,0,0,0,0,1
+763,2,2.4,Netherlands,Europe & Central Asia,High income,11;15,11,2,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,1,0
+764,1,1.1,Austria,Europe & Central Asia,High income,,,0,,1,0,1,,Modelling / quantitative,,0,0,0,0,0,0,0
+765,1,1.3,Germany,Europe & Central Asia,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+766,3,3.5,Nigeria,Sub-Saharan Africa,Low & middle income,10;5;13,10,3,,1,1,0,,,Sustainable & just economies,0,0,1,1,1,0,0
+767,1,1.2,Brazil,Latin America & Caribbean,Low & middle income,17;6;16,17,3,,1,0,1,,,Governance & partnerships,0,0,0,0,0,1,1
+768,5,5.5,Austria,Europe & Central Asia,High income,9,9,1,,1,0,1,Science & technology,Modelling / quantitative,Urban & infrastructure,1,0,0,0,0,0,0
+769,2,2.2,Netherlands,Europe & Central Asia,High income,15,15,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+770,4,4.5,China,East Asia & Pacific,Low & middle income,3;8,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+771,2,2.2,Greece,Europe & Central Asia,High income,15,15,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+772,5,5.2,Australia,East Asia & Pacific,High income,7;9,7,2,,0,0,0,Science & technology,,Energy decarbonization & climate,1,0,0,1,0,0,0
+773,1,1.4,France,Europe & Central Asia,High income,15,15,1,,1,0,1,,Conceptual / policy analysis,Environmental commons,0,0,0,0,0,1,0
+774,2,2.2,Netherlands,Europe & Central Asia,High income,16;15,16,2,,0,0,0,,,Governance & partnerships,0,0,0,0,0,1,1
+775,2,2.5,Philippines,East Asia & Pacific,Low & middle income,12;8,12,2,,0,0,0,,Qualitative / case study,Sustainable & just economies,0,0,0,0,1,0,0
+776,4,4.5,Netherlands,Europe & Central Asia,High income,13;2,13,2,,0,0,0,,,Energy decarbonization & climate,0,1,0,1,0,0,0
+777,2,2.1,Netherlands,Europe & Central Asia,High income,,,0,,0,1,0,,,,0,0,0,0,0,0,0
+778,3,3.3,Netherlands,Europe & Central Asia,High income,13;7;16,13,3,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+779,3,3.3,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+780,5,5.3,Unknown,Unknown,Unknown,16;9,16,2,,0,0,0,Economy & finance;Governance;Science & technology,,Governance & partnerships,1,0,0,0,0,0,1
+781,5,5.1,Cyprus,Europe & Central Asia,High income,9;7,9,2,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,1,0,0,0
+782,2,2.4,China,East Asia & Pacific,Low & middle income,11,11,1,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+783,1,1.4,South Africa,Sub-Saharan Africa,Low & middle income,16;10,16,2,,1,0,1,,,Governance & partnerships,0,0,0,0,1,0,1
+784,3,3.3,India,South Asia,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+785,2,2.3,South Africa,Sub-Saharan Africa,Low & middle income,9,9,1,,0,0,0,,Review / synthesis,Urban & infrastructure,1,0,0,0,0,0,0
+786,5,5.5,Netherlands,Europe & Central Asia,High income,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+787,2,2.3,Netherlands,Europe & Central Asia,High income,4,4,1,,0,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+788,1,1.4,Netherlands,Europe & Central Asia,High income,5,5,1,5,1,0,1,,Modelling / quantitative,Human well-being & capabilities,0,0,1,0,0,0,0
+789,4,4.2,Netherlands,Europe & Central Asia,High income,16;6,16,2,,0,0,0,Governance,,Governance & partnerships,0,0,0,0,0,1,1
+790,1,1.4,Unknown,Unknown,Unknown,17,17,1,,1,0,1,,,Governance & partnerships,0,0,0,0,0,0,1
+791,2,2.3,Unknown,Unknown,Unknown,17,17,1,,0,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+792,5,5.5,Unknown,Unknown,Unknown,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+793,2,2.5,Indonesia,East Asia & Pacific,Low & middle income,8,8,1,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+794,2,2.3,South Africa,Sub-Saharan Africa,Low & middle income,14,14,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+795,1,1.5,Germany,Europe & Central Asia,High income,,,0,,1,0,1,,Conceptual / policy analysis,,0,0,0,0,0,0,0
+796,1,1.3,United States,North America,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+797,1,1.1,United States,North America,High income,9,9,1,,1,0,0,,,Urban & infrastructure,1,0,0,0,0,0,0
+798,3,3.3,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,Modelling / quantitative,Energy decarbonization & climate,0,0,0,1,0,0,0
+799,1,1.4,United States,North America,High income,,,0,,1,1,1,,,,0,0,0,0,0,0,0
+800,2,2.2,Unknown,Unknown,Unknown,16;17;15;6,16,4,,0,0,0,Individual & collective action,,Governance & partnerships,0,0,0,0,0,1,1
+802,1,1.4,Ghana,Sub-Saharan Africa,Low & middle income,8;1,8,2,,1,0,1,,,Sustainable & just economies,0,0,1,0,1,0,0
+803,5,5.3,Unknown,Unknown,Unknown,16;11;14;9,16,4,,0,0,0,Governance,,Governance & partnerships,1,0,0,0,0,1,1
+804,1,1.4,Australia,East Asia & Pacific,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+805,1,1.3,Unknown,Unknown,Unknown,7,7,1,,1,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+806,2,2.2,Portugal,Europe & Central Asia,High income,15,15,1,,0,0,0,,Review / synthesis,Environmental commons,0,0,0,0,0,1,0
+807,1,1.1,Hungary,Europe & Central Asia,High income,4;13;16,4,3,,1,0,0,,,Human well-being & capabilities,0,0,1,1,0,0,1
+808,2,2.2,Unknown,Unknown,Unknown,15,15,1,,0,0,0,,,Environmental commons,0,0,0,0,0,1,0
+809,2,2.5,Unknown,Unknown,Unknown,8;9;12,8,3,,0,0,0,,,Sustainable & just economies,1,0,0,0,1,0,0
+810,2,2.5,Unknown,Unknown,Unknown,8;12,8,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+811,1,1.4,Australia,East Asia & Pacific,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+812,1,1.2,Indonesia,East Asia & Pacific,Low & middle income,17,17,1,,1,0,0,Economy & finance,,Governance & partnerships,0,0,0,0,0,0,1
+813,1,1.1,Unknown,Unknown,Unknown,16;17,16,2,,1,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+814,2,2.5,Indonesia,East Asia & Pacific,Low & middle income,8;12,8,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+815,4,4.4,Unknown,Unknown,Unknown,3;13,3,2,,0,0,0,,,Human well-being & capabilities,0,0,1,1,0,0,0
+816,2,2.2,Germany,Europe & Central Asia,High income,15,15,1,,1,0,1,,,Environmental commons,0,0,0,0,0,1,0
+817,3,3.2,Netherlands,Europe & Central Asia,High income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+818,5,5.5,China,East Asia & Pacific,Low & middle income,9;17,9,2,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,1
+819,1,1.5,Netherlands,Europe & Central Asia,High income,,,0,,1,0,1,,Modelling / quantitative,,0,0,0,0,0,0,0
+820,2,2.2,Spain,Europe & Central Asia,High income,14;15,14,2,,0,0,0,,Modelling / quantitative,Environmental commons,0,0,0,0,0,1,0
+821,1,1.2,Germany,Europe & Central Asia,High income,17;11,17,2,,1,0,0,,,Governance & partnerships,1,0,0,0,0,0,1
+822,4,4.3,Netherlands,Europe & Central Asia,High income,17,17,1,,0,0,0,,,Governance & partnerships,0,0,0,0,0,0,1
+823,4,4.4,Unknown,Unknown,Unknown,3,3,1,,1,0,0,,,Human well-being & capabilities,0,0,1,0,0,0,0
+824,1,1.3,Austria,Europe & Central Asia,High income,,,0,,1,0,0,,,,0,0,0,0,0,0,0
+825,2,2.3,Ecuador,Latin America & Caribbean,Low & middle income,2;11,2,2,,0,0,0,,,Food systems & nutrition,1,1,0,0,0,0,0
+826,5,5.5,Austria,Europe & Central Asia,High income,9,9,1,,1,0,1,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
+827,4,4.3,Austria,Europe & Central Asia,High income,12;14,12,2,,0,0,0,,,Sustainable & just economies,0,0,0,0,1,1,0
+828,3,3.2,Nigeria,Sub-Saharan Africa,Low & middle income,13,13,1,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,0
+829,3,3.3,Unknown,Unknown,Unknown,13,13,1,,0,0,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,0,0
+830,2,2.1,Unknown,Unknown,Unknown,6;7;14,6,3,,0,1,0,,,Environmental commons,0,0,0,1,0,1,0
+831,1,1.1,Unknown,Unknown,Unknown,1;8,1,2,,1,0,0,,,Human well-being & capabilities,0,0,1,0,1,0,0
+832,1,1.1,Unknown,Unknown,Unknown,8;10,8,2,,1,0,0,,,Sustainable & just economies,0,0,0,0,1,0,0
+833,2,2.1,Iran,Middle East & North Africa,Low & middle income,13;16;6;7,13,4,,0,1,0,,Conceptual / policy analysis,Energy decarbonization & climate,0,0,0,1,0,1,1
+835,2,2.3,Italy,Europe & Central Asia,High income,4,4,1,,0,0,0,Capacity building,,Human well-being & capabilities,0,0,1,0,0,0,0
+836,5,5.4,Italy,Europe & Central Asia,High income,,,0,,1,0,1,,,,0,0,0,0,0,0,0
+837,2,2.4,Unknown,Unknown,Unknown,11;6,11,2,,0,0,0,,,Urban & infrastructure,1,0,0,0,0,1,0
+838,5,5.1,Netherlands,Europe & Central Asia,High income,12;9,12,2,,0,0,0,Science & technology,,Sustainable & just economies,1,0,0,0,1,0,0
+839,5,5.5,Germany,Europe & Central Asia,High income,15;9,15,2,,1,0,1,Science & technology,,Environmental commons,1,0,0,0,0,1,0
+840,4,4.5,India,South Asia,Low & middle income,2;3,2,2,,0,0,0,,,Food systems & nutrition,0,1,1,0,0,0,0
+841,4,4.4,India,South Asia,Low & middle income,3;2;11,3,3,,0,0,0,,,Human well-being & capabilities,1,1,1,0,0,0,0
+842,5,5.5,United Kingdom,Europe & Central Asia,High income,7;9,7,2,,1,0,1,Science & technology,,Energy decarbonization & climate,1,0,0,1,0,0,0
+843,3,3.5,United Kingdom,Europe & Central Asia,High income,7;16,7,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,0,0,1
+844,3,3.5,Unknown,Unknown,Unknown,7;12,7,2,,0,0,0,,,Energy decarbonization & climate,0,0,0,1,1,0,0
+845,5,5.1,Italy,Europe & Central Asia,High income,9,9,1,,0,0,0,Science & technology,,Urban & infrastructure,1,0,0,0,0,0,0
